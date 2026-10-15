@@ -1,0 +1,25 @@
+# Keep the sbx-pi build context small and avoid shipping
+# host-specific / sensitive / platform-specific files into the image.
+
+# Everything by default, we only need .pi for this build
+*
+!.pi
+!.pi/**
+
+# Reinstalled fresh inside the container (macOS node_modules won't run on Linux)
+.pi/agent/npm/node_modules
+
+# macOS-only binary, not usable inside the Linux container
+.pi/agent/bin
+
+# Secrets/credentials - never bake into an image, pass via env vars / sbx secret at runtime
+.pi/agent/auth.json
+
+# Host-specific absolute paths, meaningless inside the container
+.pi/agent/trust.json
+
+# Conversation history - no reason to ship into the image
+.pi/agent/sessions
+
+# Local cache/model listing, regenerated on first run
+.pi/agent/models-store.json
