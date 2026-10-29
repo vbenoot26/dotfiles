@@ -109,3 +109,6 @@ prc() {
   printf '%s' "$url" | pbcopy
   echo "Copied: $url"
 }
+
+autoload -U +X bashcompinit && bashcompinit
+complete -o nospace -C /opt/homebrew/bin/terraform terraform
