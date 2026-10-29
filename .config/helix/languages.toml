@@ -25,5 +25,5 @@ command = "gopls"
 [language-server.gopls.config]
 "build.buildFlags" = ["-tags=test"]
 
-[language-server.golangci-lint-lsp.config]
-command = ["golangci-lint", "run", "--output.json.path=stdout", "--show-stats=false", "--issues-exit-code=1", "--fast-only"]
+# [language-server.golangci-lint-lsp.config]
+# command = ["golangci-lint", "run", "--show-stats=false", "--issues-exit-code=1"]

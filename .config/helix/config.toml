@@ -13,6 +13,7 @@ C-y = [
   ':open %sh{cat /tmp/unique-file}',
   ':redraw',
 ]
+C-t = ":run-shell-command run-current-go-test.sh %{buffer_name} %{cursor_line}"
  
 
 [keys.normal.space.space]
@@ -35,6 +36,7 @@ select = "underline"
 
 [editor.file-picker]
 hidden = false
+git-ignore = false
 
 [editor.soft-wrap]
 enable = true
