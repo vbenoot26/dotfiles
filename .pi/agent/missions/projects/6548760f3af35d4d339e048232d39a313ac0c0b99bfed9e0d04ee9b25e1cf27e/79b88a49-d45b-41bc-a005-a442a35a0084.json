@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "79b88a49-d45b-41bc-a005-a442a35a0084",
+  "title": "NOVA-1217: dynamic Cosmos/ServiceBus IPs via chart values",
+  "objective": "Implement Option B design across both repos (ales chart exposes amqp.ip/mongo.ip; infra wires Terraform outputs via helm_release set), then review both diffs together.",
+  "status": "failed",
+  "createdAt": "2026-10-29T12:57:52.395Z",
+  "updatedAt": "2026-10-29T14:13:56.426Z",
+  "runs": [
+    {
+      "runId": "6309c9aa-6c3f-4529-acd4-9968bdaaae3c",
+      "mode": "workflow",
+      "asyncDir": "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/6309c9aa-6c3f-4529-acd4-9968bdaaae3c",
+      "status": "failed",
+      "startedAt": "2026-10-29T12:57:52.407Z",
+      "completedAt": "2026-10-29T14:13:56.426Z"
+    }
+  ],
+  "workflowChildren": [
+    {
+      "workflowRunId": "6309c9aa-6c3f-4529-acd4-9968bdaaae3c",
+      "key": "infra-impl",
+      "status": "failed",
+      "startedAt": "2026-10-29T12:57:52.445Z",
+      "updatedAt": "2026-10-29T13:42:15.790Z",
+      "artifactPaths": [
+        "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/8ff5e978-5013-4b0e-aeb9-8dc0955e3791",
+        "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a/8ff5e978-5013-4b0e-aeb9-8dc0955e3791/run-0/session.jsonl"
+      ],
+      "runId": "8ff5e978-5013-4b0e-aeb9-8dc0955e3791",
+      "agent": "worker",
+      "label": "Wire dynamic Cosmos/ServiceBus IPs in infra repo",
+      "completedAt": "2026-10-29T13:42:15.790Z",
+      "sessionPath": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a/8ff5e978-5013-4b0e-aeb9-8dc0955e3791/run-0/session.jsonl",
+      "heartbeat": {
+        "updatedAt": "2026-10-29T13:42:15.790Z",
+        "status": "failed"
+      }
+    },
+    {
+      "workflowRunId": "6309c9aa-6c3f-4529-acd4-9968bdaaae3c",
+      "key": "ales-impl",
+      "status": "completed",
+      "startedAt": "2026-10-29T12:57:52.488Z",
+      "updatedAt": "2026-10-29T12:59:40.139Z",
+      "artifactPaths": [
+        "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/82aeda5c-93d0-4b95-9950-f7b407d3237e",
+        "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a/82aeda5c-93d0-4b95-9950-f7b407d3237e/run-0/session.jsonl"
+      ],
+      "runId": "82aeda5c-93d0-4b95-9950-f7b407d3237e",
+      "agent": "worker",
+      "label": "Expose amqp.ip/mongo.ip in ales chart",
+      "completedAt": "2026-10-29T12:59:40.139Z",
+      "sessionPath": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a/82aeda5c-93d0-4b95-9950-f7b407d3237e/run-0/session.jsonl",
+      "heartbeat": {
+        "updatedAt": "2026-10-29T12:59:40.139Z",
+        "status": "completed"
+      }
+    },
+    {
+      "workflowRunId": "6309c9aa-6c3f-4529-acd4-9968bdaaae3c",
+      "key": "cross-repo-review",
+      "status": "failed",
+      "startedAt": "2026-10-29T13:42:16.150Z",
+      "updatedAt": "2026-10-29T14:13:56.384Z",
+      "artifactPaths": [
+        "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/c9d97787-4190-4bf8-b052-99f3fb9f6907",
+        "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a/c9d97787-4190-4bf8-b052-99f3fb9f6907/run-0/session.jsonl"
+      ],
+      "runId": "c9d97787-4190-4bf8-b052-99f3fb9f6907",
+      "agent": "reviewer",
+      "label": "Review infra+ales dynamic IP wiring",
+      "completedAt": "2026-10-29T14:13:56.384Z",
+      "sessionPath": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a/c9d97787-4190-4bf8-b052-99f3fb9f6907/run-0/session.jsonl",
+      "heartbeat": {
+        "updatedAt": "2026-10-29T14:13:56.384Z",
+        "status": "failed"
+      }
+    }
+  ],
+  "decisions": [],
+  "artifacts": [
+    {
+      "kind": "status",
+      "path": "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/6309c9aa-6c3f-4529-acd4-9968bdaaae3c/status.json"
+    },
+    {
+      "kind": "other",
+      "path": "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/6309c9aa-6c3f-4529-acd4-9968bdaaae3c/events.jsonl",
+      "description": "Lifecycle events"
+    },
+    {
+      "kind": "output",
+      "path": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/subagent-artifacts/8ff5e978-5013-4b0e-aeb9-8dc0955e3791_worker_output.md"
+    },
+    {
+      "kind": "output",
+      "path": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/subagent-artifacts/82aeda5c-93d0-4b95-9950-f7b407d3237e_worker_output.md"
+    },
+    {
+      "kind": "output",
+      "path": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/subagent-artifacts/c9d97787-4190-4bf8-b052-99f3fb9f6907_reviewer_output.md"
+    }
+  ],
+  "receipts": [],
+  "cwd": "/Users/vincentbenoot/projects/nova/infra-tf-audit-infra/clanker",
+  "ownerSessionId": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a.jsonl",
+  "summary": "Error: Run 'cross-repo-review' failed: Subagent timed out after 1800000ms.\n    at MessagePort.<anonymous> ([worker eval]:975:21)\n    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:872:20)\n    at MessagePort.<anonymous> (node:internal/per_context/messageport:23:28)"
+}

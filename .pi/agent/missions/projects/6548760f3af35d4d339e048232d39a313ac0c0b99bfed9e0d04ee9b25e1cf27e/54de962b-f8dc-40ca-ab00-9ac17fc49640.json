@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "54de962b-f8dc-40ca-ab00-9ac17fc49640",
+  "title": "[prompt redacted]",
+  "objective": "[prompt redacted]",
+  "status": "completed",
+  "createdAt": "2026-10-29T12:47:10.242Z",
+  "updatedAt": "2026-10-29T12:47:48.797Z",
+  "runs": [
+    {
+      "runId": "8161525c-4f86-4507-9e98-bca9e8585a3a",
+      "mode": "single",
+      "agent": "scout",
+      "status": "completed",
+      "startedAt": "2026-10-29T12:47:48.797Z",
+      "completedAt": "2026-10-29T12:47:48.797Z",
+      "usage": {
+        "tokens": 3595
+      }
+    }
+  ],
+  "workflowChildren": [],
+  "decisions": [],
+  "artifacts": [
+    {
+      "kind": "output",
+      "path": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/subagent-artifacts/8161525c-4f86-4507-9e98-bca9e8585a3a_scout_0_output.md"
+    },
+    {
+      "kind": "output",
+      "path": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/subagent-artifacts/outputs/8161525c-4f86-4507-9e98-bca9e8585a3a/context.md"
+    },
+    {
+      "kind": "other",
+      "path": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/subagent-artifacts/8161525c-4f86-4507-9e98-bca9e8585a3a_scout_0_transcript.jsonl",
+      "description": "Child transcript"
+    }
+  ],
+  "receipts": [],
+  "cwd": "/Users/vincentbenoot/projects/nova/infra-tf-audit-infra/clanker",
+  "ownerSessionId": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a.jsonl",
+  "summary": "Run fan-out: 1/64 used, 63 remaining\n# networkPolicy Comparison — helm_values/ales/{dev,uat,e2e,prd-weu,prd-neu}.yaml\n\nScope: `networkPolicy.ingress` and `networkPolicy.egress`, excluding the known\nenvironment-specific \"Azure Service Bus\" (port 5671) and \"Mongo\" (port 10255) ipBlock rules.\n\n## Summary\n\n| Rule | Identical across all 5 files? | Notes |\n|---|---|---|\n| `ingress` | ✅ Yes | `ingress: []` in every file, byte-for-byte identical |\n| egress rule 1 — luna/apr-luna (namespaceSelector+podSelector → TCP 8443) | ✅ Yes | identical content and structure in all 5 files; same position (1st egress entry) |\n| egress rule 2 — public internet `0.0.0.0/0` → TCP 443 | ✅ Yes | identical content and structure in all 5 files; same position (2nd egress entry) |\n| Azure Service Bus (excluded per instructions) | n/a | IP differs per env as expected (3rd egress entry, all files) |\n| Mongo (excluded per instructions) | n/a | IP(s) differ per env as expected (4th egress entry, all files); dev/e2e/uat have 2 distinct IPs, prd-weu/prd-neu both show `\"UNKNOWN\"` placeholder twice (identical to each other, differs from the other 3 only in CIDR value, not structure) |\n| Additional rules present only in some envs | None found | Every file has exactly 4 egress entries, 0 ingress entries — no env has extra/missing rules |\n\n**Conclusion:** Aside from the two excluded IP-specific rules, the `networkPolicy` section is byte-for-byte identical across all 5 environment files, including ordering, indentation, selectors, ports, and inline comments.\n\n## Exact line ranges per file\n\n| File | networkPolicy block | ingress | egress rule 1 (luna) | egress rule 2 (0.0.0.0/0) | egress rule 3 (Service Bus, excluded) | egress rule 4 (Mongo, excluded) |\n|---|---|---|---|---|---|---|\n| dev.yaml | 75-109 | 76 | 78-87 | 89-93 | 96-100 | 102-109 |\n| uat.yaml | 76-110 | 77 | 79-88 | 90-94 | 97-101 | 103-110 |\n| e2e.yaml | 76-108 | 77 | 79-88 | 90-94 | 97-101 | 103-108 |\n| prd-weu.yaml | 76-110 | 77 | 79-88 | 90...",
+  "acceptance": {
+    "status": "attested",
+    "evidenceStatus": "attested",
+    "explicit": false,
+    "effectiveAcceptance": {
+      "level": "attested",
+      "explicit": false,
+      "inferredReason": [
+        "default lightweight attestation"
+      ],
+      "criteria": [
+        {
+          "id": "criterion-1",
+          "must": "Return a concise result and residual risks when applicable",
+          "evidence": [
+            "manual-notes",
+            "residual-risks"
+          ],
+          "severity": "required"
+        }
+      ],
+      "evidence": [
+        "manual-notes",
+        "residual-risks"
+      ],
+      "verify": [],
+      "stopRules": []
+    },
+    "inferredReason": [
+      "default lightweight attestation"
+    ],
+    "criteria": [
+      {
+        "id": "criterion-1",
+        "must": "Return a concise result and residual risks when applicable",
+        "evidence": [
+          "manual-notes",
+          "residual-risks"
+        ],
+        "severity": "required"
+      }
+    ],
+    "runtimeChecks": [],
+    "verifyRuns": [],
+    "childReport": {
+      "criteriaSatisfied": [
+        {
+          "id": "criterion-1",
+          "status": "satisfied",
+          "evidence": "Compared networkPolicy.ingress/egress across all 5 ales yaml files via grep/sed line extraction, confirmed ingress and the two non-IP egress rules (luna, 0.0.0.0/0) are byte-for-byte identical in content/position/ports across all files, confirmed no extra rules exist in any env, and wrote full comparison with exact line ranges and raw YAML snippets to the required output path."
+        }
+      ],
+      "changedFiles": [],
+      "testsAddedOrUpdated": [],
+      "commandsRun": [
+        {
+          "command": "grep -n networkPolicy and sed line-range extraction across 5 files",
+          "result": "passed",
+          "summary": "Extracted and diffed networkPolicy blocks; confirmed identical non-IP rules"
+        }
+      ],
+      "validationOutput": [
+        "ingress: [] identical in all 5 files; luna rule (lines ~78-88) identical; 0.0.0.0/0 rule (lines ~89-94) identical; 4 egress entries in every file, no extras"
+      ],
+      "residualRisks": [
+        "e2e.yaml Mongo rule has only 1 ipBlock entry vs 2 in other envs — flagged but not deep-analyzed since Mongo rule was explicitly excluded from scope",
+        "prd-weu and prd-neu Service Bus/Mongo values are literal 'UNKNOWN' placeholders, suggesting those env files may be incomplete/templated — outside scope but worth parent's attention"
+      ],
+      "noStagedFiles": true,
+      "diffSummary": "Read-only comparison task; no files modified",
+      "reviewFindings": [
+        "no blockers"
+      ],
+      "manualNotes": "Full report with line ranges and raw YAML written to the specified artifact path."
+    }
+  }
+}

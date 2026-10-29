@@ -18,6 +18,16 @@
 
 set -euo pipefail
 
+# One-time (idempotent): register GitHub auth as a dynamic secret, resolved
+# from the host's already-authenticated `gh` CLI session. Sandboxes see a
+# masked placeholder in $GH_TOKEN; Docker Sandbox's proxy swaps in the real
+# token only for requests to GitHub's hosts - the real token never enters
+# the container. Re-running this is harmless (sbx secret set overwrites).
+if command -v gh &>/dev/null && gh auth token &>/dev/null; then
+  sbx secret set github --command 'gh auth token' --no-verify >/dev/null \
+    || echo "warning: failed to register 'github' sbx secret - gh inside sandboxes may not authenticate" >&2
+fi
+
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 IMAGE_TAG="sbx-shell-pi:local"
 

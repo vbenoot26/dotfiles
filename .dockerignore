@@ -1,10 +1,11 @@
 # Keep the sbx-pi build context small and avoid shipping
 # host-specific / sensitive / platform-specific files into the image.
 
-# Everything by default, we only need .pi for this build
+# Everything by default, we only need .pi and sbx/ for this build
 *
 !.pi
 !.pi/**
+!sbx/acli-autologin.sh
 
 # Reinstalled fresh inside the container (macOS node_modules won't run on Linux)
 .pi/agent/npm/node_modules

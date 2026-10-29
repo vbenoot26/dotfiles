@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "missionId": "1defc1de-bfb3-4e93-bf77-386a5039e8e4",
+  "projectRoot": "/Users/vincentbenoot/projects/nova/infra-tf-audit-infra/clanker",
+  "recordPath": "/Users/vincentbenoot/.pi/agent/missions/projects/6548760f3af35d4d339e048232d39a313ac0c0b99bfed9e0d04ee9b25e1cf27e/1defc1de-bfb3-4e93-bf77-386a5039e8e4.json",
+  "title": "[prompt redacted]",
+  "status": "active",
+  "updatedAt": "2026-10-29T14:16:03.671Z",
+  "lastRunId": "22c8f1cf-5ecf-42ea-8a50-bf89a050aede"
+}

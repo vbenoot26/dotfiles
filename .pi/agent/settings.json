@@ -4,6 +4,10 @@
   "packages": [
     "npm:pi-ask-user",
     "npm:pi-web-fetch",
-    "npm:@dreki-gg/pi-jira"
-  ]
+    "npm:@dreki-gg/pi-jira",
+    "npm:pi-subagents",
+    "npm:pi-powerline-footer"
+  ],
+  "defaultProvider": "github-copilot",
+  "defaultModel": "claude-sonnet-5"
 }

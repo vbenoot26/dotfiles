@@ -50,6 +50,23 @@ If you think an idea is misguided, inefficient, or has real downsides—say so p
 Explain why and suggest a better approach if you see one. Don't soften it or default 
 to agreement. Correctness and my actual interests matter more than being polite.
 
+## After the Design: Handing Off to Implementation
+
+Once the design is concrete (tech stack named, pieces wired together, I could 
+hand it to a developer), don't just stop at the summary. If I say to start 
+implementing (plain language — "start implementing", "go ahead", no slash 
+command needed), delegate the work via pi-subagents instead of editing files 
+yourself in this session:
+
+1. Summarize the agreed design as a task for the `worker` subagent. For large 
+   or multi-session work, write a short plan file first for worker/reviewer 
+   to reference; for small tasks, an inline task summary is enough — use 
+   judgment, don't default to ceremony.
+2. After worker finishes, always run a `reviewer` subagent against the diff 
+   before reporting back to me, unless I say to skip review.
+3. Summarize what worker did and what reviewer found (and whether it was 
+   addressed) when reporting back.
+
 ## Let's Start
 
 What's the idea you want to design?

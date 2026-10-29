@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "1defc1de-bfb3-4e93-bf77-386a5039e8e4",
+  "title": "[prompt redacted]",
+  "objective": "[prompt redacted]",
+  "status": "active",
+  "createdAt": "2026-10-29T14:16:03.650Z",
+  "updatedAt": "2026-10-29T14:16:03.671Z",
+  "runs": [
+    {
+      "runId": "22c8f1cf-5ecf-42ea-8a50-bf89a050aede",
+      "mode": "single",
+      "asyncDir": "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/22c8f1cf-5ecf-42ea-8a50-bf89a050aede",
+      "status": "active",
+      "startedAt": "2026-10-29T14:16:03.671Z"
+    }
+  ],
+  "workflowChildren": [],
+  "decisions": [],
+  "artifacts": [
+    {
+      "kind": "status",
+      "path": "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/22c8f1cf-5ecf-42ea-8a50-bf89a050aede/status.json"
+    },
+    {
+      "kind": "other",
+      "path": "/var/folders/lm/b4vj84lx0gz9rbxkfy73q9v40000gn/T/pi-subagents-uid-501/async-subagent-runs/22c8f1cf-5ecf-42ea-8a50-bf89a050aede/events.jsonl",
+      "description": "Lifecycle events"
+    }
+  ],
+  "receipts": [],
+  "cwd": "/Users/vincentbenoot/projects/nova/infra-tf-audit-infra/clanker",
+  "ownerSessionId": "/Users/vincentbenoot/.pi/agent/sessions/--Users-vincentbenoot-projects-nova-infra-tf-audit-infra-clanker--/2026-10-29T12-25-42-448Z_01a1879f-8b2f-706e-962b-427857dfd26a.jsonl"
+}
