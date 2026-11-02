@@ -6,7 +6,8 @@
     "npm:pi-web-fetch",
     "npm:@dreki-gg/pi-jira",
     "npm:pi-subagents",
-    "npm:pi-powerline-footer"
+    "npm:pi-powerline-footer",
+    "npm:@jmcombs/pi-notify"
   ],
   "defaultProvider": "github-copilot",
   "defaultModel": "claude-sonnet-5"
