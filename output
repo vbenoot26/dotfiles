@@ -1,0 +1,37 @@
+PipeWire 'pipewire-0' [1.6.9, vincentb@vincent-b760ds3hax, cookie:3577855252]
+ └─ Clients:
+        32. xdg-desktop-portal                  [1.6.9, vincentb@vincent-b760ds3hax, pid:1278]
+        33. WirePlumber                         [1.6.9, vincentb@vincent-b760ds3hax, pid:1469]
+        42. WirePlumber [client]                [1.6.9, vincentb@vincent-b760ds3hax, pid:1469]
+        59. pipewire                            [1.6.9, vincentb@vincent-b760ds3hax, pid:2072]
+        60. Brave input                         [1.6.9, vincentb@vincent-b760ds3hax, pid:2058]
+        61. wpctl                               [1.6.9, vincentb@vincent-b760ds3hax, pid:37997]
+
+Audio
+ ├─ Devices:
+ │      43. AD107 High Definition Audio Controller [alsa]
+ │      44. Built-in Audio                      [alsa]
+ │  
+ ├─ Sinks:
+ │      67. Built-in Audio Analog Stereo        [vol: 0.60]
+ │  
+ ├─ Sources:
+ │  
+ ├─ Filters:
+ │  
+ └─ Streams:
+
+Video
+ ├─ Devices:
+ │  
+ ├─ Sinks:
+ │  
+ ├─ Sources:
+ │  
+ ├─ Filters:
+ │  
+ └─ Streams:
+
+Settings
+ └─ Default Configured Devices:
+         0. Audio/Sink    alsa_output.pci-0000_00_1f.3.analog-stereo

@@ -3,7 +3,9 @@
   "private": true,
   "dependencies": {
     "@dreki-gg/pi-jira": "^0.3.1",
-    "pi-ask-user": "^0.15.0",
+    "@ff-labs/pi-fff": "^0.11.0",
+    "@ollama/pi-web-search": "^0.0.5",
+    "pi-ask-user": "^0.16.0",
     "pi-copilot-auto": "^0.1.0",
     "pi-web-fetch": "^1.1.0"
   },

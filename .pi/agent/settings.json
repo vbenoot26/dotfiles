@@ -1,12 +1,15 @@
 {
-  "lastChangelogVersion": "0.85.1",
-  "theme": "dark",
+  "defaultModel": "qwen3.6:27b",
+  "defaultProvider": "ollama",
+  "lastChangelogVersion": "1.3.0",
   "packages": [
     "npm:pi-ask-user",
     "npm:pi-web-fetch",
     "npm:@dreki-gg/pi-jira",
-    "npm:pi-copilot-auto"
+    "npm:pi-copilot-auto",
+    "npm:@ff-labs/pi-fff",
+    "npm:@ollama/pi-web-search"
   ],
-  "defaultProvider": "github-copilot",
-  "defaultModel": "auto"
+  "theme": "dark",
+  "hideThinkingBlock": false
 }

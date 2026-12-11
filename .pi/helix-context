@@ -1,2 +1,2 @@
-// .config/helix/config.toml
-x = ":pipe-to /home/vincentb/dotfiles/scripts/helix-send-to-pi.sh %{buffer_name}"
+// from file: notes/todo_clean.md
+- [ ] Fix onboarding & CASE ordering and clarity (make help & flag guidance prominent)
