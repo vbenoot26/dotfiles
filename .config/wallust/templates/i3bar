@@ -1,0 +1,19 @@
+bar {
+	font pango: Noto Sans Regular 10
+    status_command i3blocks -c ~/.config/i3/i3blocks.conf
+	position bottom
+	tray_padding 0
+	strip_workspace_numbers yes
+
+	colors {
+		separator          {{color5}}
+		background         {{background}}
+		statusline         {{foreground}}
+		#                          border              bg                  txt
+		focused_workspace   {{color8}}          {{color7}}          {{background}}
+		active_workspace    {{color4}}          {{color8}}          {{background}}
+		inactive_workspace  {{background}}      {{background}}      {{color8}}
+		urgent_workspace    {{color1}}          {{color1}}          {{background}}
+		binding_mode        {{color1}}          {{color1}}          {{background}}
+	}
+}

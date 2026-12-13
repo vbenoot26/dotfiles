@@ -1,15 +1,19 @@
 {
   "defaultModel": "qwen3.6:27b",
   "defaultProvider": "ollama",
-  "lastChangelogVersion": "1.3.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
     "npm:pi-ask-user",
     "npm:pi-web-fetch",
     "npm:@dreki-gg/pi-jira",
     "npm:pi-copilot-auto",
     "npm:@ff-labs/pi-fff",
-    "npm:@ollama/pi-web-search"
+    "npm:pi-free"
   ],
   "theme": "dark",
-  "hideThinkingBlock": false
+  "hideThinkingBlock": false,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@dreki-gg/pi-jira\",\"scope\":\"user\"}": "0.3.1",
+    "{\"source\":\"npm:pi-free\",\"scope\":\"user\"}": "2.9.0"
+  }
 }

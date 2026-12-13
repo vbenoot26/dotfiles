@@ -1,0 +1,65 @@
+{
+  "models": {
+    "llm7/default": {
+      "totalCalls": 1,
+      "successCalls": 0,
+      "errorCalls": 1,
+      "totalTokens": 0,
+      "totalPromptTokens": 0,
+      "totalCompletionTokens": 0,
+      "totalLatencyMs": 413,
+      "totalCost": 0,
+      "avgLatencyMs": 0,
+      "avgTokensPerSecond": 0,
+      "successRate": 0,
+      "recentCalls": [
+        {
+          "timestamp": 1797162949582,
+          "provider": "llm7",
+          "model": "default",
+          "success": false,
+          "latencyMs": 413,
+          "promptTokens": 0,
+          "completionTokens": 0,
+          "totalTokens": 0,
+          "tokensPerSecond": 0,
+          "cost": 0,
+          "stopReason": "error",
+          "error": "429: {\"message\":\"Your free token allowance has been reached. Please retry in 3600 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/billing\",\"type\":\"insufficient_quota\",\"param\":null,\"code\":\"quota_exceeded\",\"retry_after\":3600}",
+          "errorClass": "429"
+        }
+      ]
+    }
+  },
+  "lastUpdated": 1797162949583,
+  "diagnostics": {
+    "piAi": {
+      "recordedAt": 1797162932345,
+      "fastPathRoot": null,
+      "fastPathVersion": null,
+      "fastPathDefines": {
+        "compat": false,
+        "providers/all": false
+      },
+      "shadowed": false,
+      "vendored": true,
+      "entries": {
+        "compat": {
+          "root": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
+          "version": "1.10.0",
+          "file": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js",
+          "source": "on-disk",
+          "via": "host-entry/direct"
+        },
+        "providers/all": {
+          "root": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
+          "version": "1.10.0",
+          "file": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/providers/all.js",
+          "source": "on-disk",
+          "via": "host-entry/direct"
+        }
+      },
+      "events": []
+    }
+  }
+}

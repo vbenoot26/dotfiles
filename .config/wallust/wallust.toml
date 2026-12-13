@@ -1,0 +1,9 @@
+# Global space
+palette = "dark16"
+check_contrast = true    # avoids unreadable grey-on-grey from dull wallpapers
+# threshold = 20
+
+[templates]
+i3bar.template = 'i3bar'
+i3bar.target = '~/.config/i3/bar.conf'
+ 

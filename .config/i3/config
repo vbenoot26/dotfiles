@@ -156,7 +156,7 @@ bindsym $mod+Shift+r restart
 bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'You pressed the exit shortcut. Do you really want to exit i3? This will end your X session.' -B 'Yes, exit i3' 'i3-msg exit'"
 
 # toggle bar between hide and always-visible
-bindsym $mod+Shift+b exec --no-startup-id ~/.config/i3/scripts/toggle_bar
+# bindsym $mod+Shift+b exec --no-startup-id ~/.config/i3/scripts/toggle_bar
 
 # resize window (you can also use the mouse for that)
 mode "resize" {
@@ -195,8 +195,8 @@ client.placeholder      $bg     $bg     #6C7086    #6C7086    $bg
 client.background       $bg
 
 # bar
-exec_always --no-startup-id polybar main &
-exec_always --no-startup-id ~/.config/i3/scripts/hover_bar.sh &
+include ~/.config/i3/bar.conf
+
 exec --no-startup-id gnome-keyring-daemon --start --components=secrets
 
 default_border pixel 1
@@ -204,6 +204,7 @@ default_floating_border pixel 1
 hide_edge_borders smart
 
 exec_always feh --bg-scale ~/background/outerwilds.jpg
+exec_always wallust run ~/background/outerwilds.jpg
 
 #Floating windows
 for_window [window_role="About"] floating enable
