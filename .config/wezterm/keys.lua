@@ -6,7 +6,7 @@ M.apply = function(config)
 	local openinhelix = require("actions.open-helix")
 	local projects = require("actions.projects")
 
-	local project_dir = wezterm.home_dir .. "/projects"
+	local project_dir = wezterm.home_dir .. "/Projects"
 
 	local projectpicker = projects.new(project_dir .. "/*")
 	local generalpicker = projects.new(wezterm.home_dir .. "/*")
