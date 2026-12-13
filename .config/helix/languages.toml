@@ -26,3 +26,18 @@ roots =  ["/Applications/love.app/Contents/Resources"]
 
 [language-server.rust-analyzer.config]
 command = "clippy"
+
+[language-server.ltex-ls-plus]
+command = "ltex-ls-plus"
+
+[language-server.ltex-ls-plus.config.ltex]
+language = "nl-BE"
+checkFrequency = "save"
+dictionary = { "nl-BE" = [], "en-GB" = [] }
+
+[[language]]
+name = "markdown"
+text-width = 72
+soft-wrap.wrap-at-text-width = true
+language-servers = ["marksman", "ltex-ls-plus"]
+
