@@ -55,12 +55,10 @@ zinit cdreplay -q
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # Keybindings
-set -o vi
 bindkey '^p' history-search-backward
 bindkey '^n' history-search-forward
 bindkey '^[w' kill-region
 bindkey -s ^f "tmux-sessionizer\n"
-bindkey -s ^o "spot\n"
 
 # History
 HISTSIZE=5000
