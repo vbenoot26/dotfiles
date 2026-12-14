@@ -28,6 +28,11 @@ if command -v gh &>/dev/null && gh auth token &>/dev/null; then
     || echo "warning: failed to register 'github' sbx secret - gh inside sandboxes may not authenticate" >&2
 fi
 
+# asbx (../asbx) rebuilds and `sbx template load`s this exact image (same
+# Dockerfile, same tag) automatically on every `./asbx sync`, for its own
+# per-repo pi sandboxes - see harnesses/pi/harness.yaml's `image:` section
+# and main.go's buildImage(). This script stays standalone for `sbx/build.sh
+# run` (ad hoc, outside asbx); keep the two in sync if either changes.
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 IMAGE_TAG="sbx-shell-pi:local"
 

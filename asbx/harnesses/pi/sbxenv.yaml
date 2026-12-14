@@ -1,0 +1,10 @@
+schemaVersion: "1"
+agent: shell
+
+args:
+  instructions:
+    required: true
+    description: Absolute path to the generated instructions dir (passed by asbx; unused directly by this harness's env, kept because main.go always passes --env-arg instructions=...)
+
+sandboxOptions:
+  template: sbx-shell-pi:local

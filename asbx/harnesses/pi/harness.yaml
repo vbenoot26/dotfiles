@@ -1,0 +1,31 @@
+# How asbx renders shared/workflow.md for this harness.
+instructions:
+  file: APPEND_SYSTEM.md                         # pi *adds* this to the system prompt, it doesn't replace it
+  target: /home/agent/.pi/agent/APPEND_SYSTEM.md # symlinked to the rendered file; none exists in the image yet
+
+# No lsp: section - pi has no native LSP config format.
+
+# ~/.pi/agent/skills already holds real personal skills baked into the image
+# (design, go-code-review, go-debug-profile, go-design, go-test-writer, me,
+# pi-customization). merge: true adds the rendered shared/skills entries
+# (pr-review, repos) alongside them, one symlink per entry, instead of
+# replacing the whole directory.
+skills:
+  target: /home/agent/.pi/agent/skills
+  merge: true
+
+# ~/.pi/agent/extensions already holds real personal extensions baked into
+# the image (header.ts, helix-context.ts). hooks here delivers
+# harnesses/pi/hooks/asbx-notify.ts (a pi extension) and merge: true links
+# only that one file in, alongside the existing ones.
+hooks:
+  target: /home/agent/.pi/agent/extensions
+  merge: true
+
+# Built and loaded into sbx's sandboxd image store on every ./asbx sync, so
+# this harness's image never goes stale relative to sbx/Dockerfile. Mirrors
+# sbx/build.sh exactly (same Dockerfile, same tag) so the two never diverge.
+image:
+  dockerfile: ../../../sbx/Dockerfile # asbx/harnesses/pi is 3 levels below the repo root
+  context: ../../..
+  tag: sbx-shell-pi:local
