@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "0.99.1",
+  "lastChangelogVersion": "1.5.2",
   "theme": "dark",
   "packages": [
     "npm:pi-ask-user",
@@ -10,5 +10,10 @@
     "npm:@jmcombs/pi-notify"
   ],
   "defaultProvider": "github-copilot",
-  "defaultModel": "claude-sonnet-5"
+  "defaultModel": "claude-sonnet-5",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@dreki-gg/pi-jira\",\"scope\":\"user\"}": "0.3.1",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.89.0",
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0"
+  }
 }
