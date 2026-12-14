@@ -31,10 +31,10 @@
       ]
     }
   },
-  "lastUpdated": 1797162949583,
+  "lastUpdated": 1797273734402,
   "diagnostics": {
     "piAi": {
-      "recordedAt": 1797162932345,
+      "recordedAt": 1797273734402,
       "fastPathRoot": null,
       "fastPathVersion": null,
       "fastPathDefines": {
@@ -59,7 +59,17 @@
           "via": "host-entry/direct"
         }
       },
-      "events": []
+      "events": [
+        {
+          "at": "2026-12-14T18:42:13.650Z",
+          "entry": "compat",
+          "code": "ERR_MODULE_NOT_FOUND",
+          "fastPathRoot": null,
+          "recovered": "on-disk",
+          "resolvedRoot": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
+          "resolvedFile": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js"
+        }
+      ]
     }
   }
 }

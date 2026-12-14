@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-13T11:55:33.103Z",
+  "savedAt": "2026-12-14T18:42:14.923Z",
   "providers": {
     "opencode-free": {
       "baseUrl": "https://opencode.ai/inference/anthropic",
@@ -30,8 +30,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c00bdC84faVlQHzQcH",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f9002cePjCIw1qP80Yy",
             "x-opencode-project": "global"
           }
         },
@@ -61,8 +61,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c017c5MWq2pgfcqchX",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f90038KvKknyu7jKqss",
             "x-opencode-project": "global"
           }
         },
@@ -93,8 +93,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c00eqNOpBs8Iajf31i",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f9004Jj5D2LS6pHhrOA",
             "x-opencode-project": "global"
           }
         },
@@ -123,8 +123,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b002c57aVTw7UYDpC2",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f9005WVRD5NXKH1pGIc",
             "x-opencode-project": "global"
           }
         },
@@ -148,8 +148,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69001p13Cjl8cfgMgDt",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f9006TbonpdgYIImlqd",
             "x-opencode-project": "global"
           }
         },
@@ -179,8 +179,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b003iux6egvYd7nzOR",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f90070UlCs6vybRB0Oe",
             "x-opencode-project": "global"
           }
         },
@@ -205,8 +205,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b005KlS8SMp4hgGFpP",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f9008SkOK34b9r0F3Gn",
             "x-opencode-project": "global"
           }
         },
@@ -246,8 +246,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b006XQuWFo4hDgBfxI",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9f9009SKYBvTRdULutY8",
             "x-opencode-project": "global"
           }
         },
@@ -272,8 +272,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b007W1X0vYYk7szSG1",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa001Ny3RRswKaIelAO",
             "x-opencode-project": "global"
           }
         },
@@ -301,8 +301,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b0081fdz7psCyGvbWk",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa002ql5kn09xLgmBvo",
             "x-opencode-project": "global"
           }
         },
@@ -331,8 +331,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b009Ok0sb5wzWW1hsV",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa003NXoMATHBTvv5VH",
             "x-opencode-project": "global"
           }
         },
@@ -362,8 +362,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b00aCCSrxaGSXhoq0Q",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa004R1LJYcqi3lgVwD",
             "x-opencode-project": "global"
           }
         },
@@ -394,8 +394,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b00bgdUdGlHuLvdI0q",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa005B61OrunlSuI6Pc",
             "x-opencode-project": "global"
           }
         },
@@ -426,8 +426,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b00cI1dAVKm1MfFUrw",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa006PFhM8JtyMjTOjy",
             "x-opencode-project": "global"
           }
         },
@@ -455,8 +455,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b00dgcl22NEG74eOHW",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa007VZXRoUFdX1qpby",
             "x-opencode-project": "global"
           }
         },
@@ -485,8 +485,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b00e1bo4RYbv4vde64",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa0086yoOKjOZDFcZVG",
             "x-opencode-project": "global"
           }
         },
@@ -517,8 +517,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b00f3qdQDwnt1PUNcM",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa009aj0gxRa2K0PZbT",
             "x-opencode-project": "global"
           }
         },
@@ -550,8 +550,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c00d3KIxYGWZJrKbLv",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa00aw3p8mwTzhFl1j3",
             "x-opencode-project": "global"
           }
         },
@@ -582,8 +582,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c00cXSvMj0llElfezX",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa00b63siwVtcX4w6o0",
             "x-opencode-project": "global"
           }
         },
@@ -608,8 +608,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c001f7rLQ7G8Dpc0iq",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa00c0l7MO5QBjuDnv8",
             "x-opencode-project": "global"
           }
         },
@@ -634,8 +634,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c002PsiWJ0WG0z9pef",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa00d7TmRJWj07jbvdy",
             "x-opencode-project": "global"
           }
         },
@@ -660,8 +660,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c003ln135sH4KvKkK0",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa00emTpUEedWMVs1O7",
             "x-opencode-project": "global"
           }
         },
@@ -686,8 +686,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c004YyAB76jzB9l1SW",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa00fvTp74IscaxF7kN",
             "x-opencode-project": "global"
           }
         },
@@ -712,8 +712,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c005BzZ9GuyD2oaP9v",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa010iXe1y7GKwgTQvT",
             "x-opencode-project": "global"
           }
         },
@@ -738,8 +738,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c006c2ACnwn4JUbbC1",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa011tOaAi2bvOfcYgl",
             "x-opencode-project": "global"
           }
         },
@@ -768,8 +768,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c011z8kMyBFXZOM5d3",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa012KVOCT4Bn8YZ7QI",
             "x-opencode-project": "global"
           }
         },
@@ -799,8 +799,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c012mFWnFjkekRJHJd",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa013ENzN2ryFlO0sH4",
             "x-opencode-project": "global"
           }
         },
@@ -829,8 +829,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c022cQGoZiicZecCz2",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa014ETvIFOlZw2EAsO",
             "x-opencode-project": "global"
           }
         },
@@ -859,8 +859,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c023RMkn7jzgWEDX7q",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa015GpxTBBcHobeWCv",
             "x-opencode-project": "global"
           }
         },
@@ -889,8 +889,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c025X2qL38gkkSPpsb",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa0162ermI0IFAqLYUh",
             "x-opencode-project": "global"
           }
         },
@@ -919,8 +919,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c026IkcoQSAxn9W2UH",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa017ALDXKfFlfFyE1s",
             "x-opencode-project": "global"
           }
         },
@@ -949,8 +949,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c027i3yLf6I16Os1jp",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa018FaSr2j75TlO0B8",
             "x-opencode-project": "global"
           }
         },
@@ -979,8 +979,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c028Eq7lmRE0mP5IK6",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa019h83CI150eyfLj0",
             "x-opencode-project": "global"
           }
         },
@@ -1009,8 +1009,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c029FYF8XNf8YAR9x0",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa01a30qzrrZh5TZHno",
             "x-opencode-project": "global"
           }
         },
@@ -1039,8 +1039,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c02a6l4QN7KyVqK8rV",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa01bpmPkfr0vMVI1X1",
             "x-opencode-project": "global"
           }
         },
@@ -1069,8 +1069,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c02bfCMjnee8uNHA2j",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa01cNGutYYmFoyWjhe",
             "x-opencode-project": "global"
           }
         },
@@ -1094,8 +1094,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69002qv57k4Qs1fQD4Q",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa01d0rorajbJpNLGRd",
             "x-opencode-project": "global"
           },
           "compat": {
@@ -1137,8 +1137,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c02cM9MoJ5N6OdlVMX",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa01erV1Oiw74vJHE6J",
             "x-opencode-project": "global"
           }
         },
@@ -1168,8 +1168,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c02dMle61ynwKr8nXt",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa01fm6So4Lo8Rj0xOU",
             "x-opencode-project": "global"
           }
         },
@@ -1198,8 +1198,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c02eNDNukGVF16y8rV",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa020JWMAxz0WmulASs",
             "x-opencode-project": "global"
           }
         },
@@ -1229,8 +1229,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c02fNY7zM06AGh6ert",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa021bdzlR7sih5IYV2",
             "x-opencode-project": "global"
           }
         },
@@ -1269,8 +1269,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c030FD40bC7yPz59eV",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa022eK4Uqp0oCjDaQI",
             "x-opencode-project": "global"
           }
         },
@@ -1299,8 +1299,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c031sIPSqEZn38fjU5",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa0232yU9On3zfmCCyM",
             "x-opencode-project": "global"
           }
         },
@@ -1340,8 +1340,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c032MgWYHnXEITYNdD",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa024YrFW5nW5XoHo1q",
             "x-opencode-project": "global"
           }
         },
@@ -1381,8 +1381,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c033nke4y5KKgF7c8a",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa025JFRZhe1LxBpAaE",
             "x-opencode-project": "global"
           }
         },
@@ -1422,8 +1422,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c035evlErF776QZJDP",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa026RnSBxNliid24Do",
             "x-opencode-project": "global"
           }
         },
@@ -1463,8 +1463,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c03709vGc6WRrc3zNm",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa027uJtgFoUGO5mUbB",
             "x-opencode-project": "global"
           }
         },
@@ -1504,8 +1504,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c0387Q2iyqKLJpUeJa",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa028ZLiegEztRfU3sg",
             "x-opencode-project": "global"
           }
         },
@@ -1545,8 +1545,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c036SdujjOtT6nVp24",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa029a5TV5LBb4K4NNl",
             "x-opencode-project": "global"
           }
         },
@@ -1586,8 +1586,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c03453Ilmszb67J6Fl",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa02a5NTIsgwg44DYqu",
             "x-opencode-project": "global"
           }
         },
@@ -1611,8 +1611,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69003JqG8fntNitbB7d",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa02bEO9aVcZPxDYhJF",
             "x-opencode-project": "global"
           },
           "compat": {
@@ -1652,8 +1652,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c03c4WsUzpLu209taW",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa02cCWzfoClXZdZ7qO",
             "x-opencode-project": "global"
           }
         },
@@ -1690,8 +1690,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d001fP2tOlD0678q4i",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa02dIETkVTsc5trfbt",
             "x-opencode-project": "global"
           }
         },
@@ -1728,8 +1728,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d002Z4hVu06mCUHFRZ",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa02em1bYkoklMoe5XP",
             "x-opencode-project": "global"
           }
         },
@@ -1758,8 +1758,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d003KuQWHt9st6Pxrz",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa02fplNuXyi9v76byv",
             "x-opencode-project": "global"
           }
         },
@@ -1791,8 +1791,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c015C5oQ5xDyzbmQBI",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa030PT8aiz3vnzhi07",
             "x-opencode-project": "global"
           }
         },
@@ -1821,8 +1821,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c018Ff3GsRNHTo8Jni",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa031g2F5Qb3oDTQA02",
             "x-opencode-project": "global"
           }
         },
@@ -1852,8 +1852,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c019pXiAf45OGTwQ2P",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa032li7eETgh74K1j7",
             "x-opencode-project": "global"
           }
         },
@@ -1883,8 +1883,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c01a7NvmTMe0ZJuKTK",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa0335rQAi8a4rLnz9J",
             "x-opencode-project": "global"
           }
         },
@@ -1912,8 +1912,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d006TMGZOJko0etNwd",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa034tmojyBknQQ7dav",
             "x-opencode-project": "global"
           }
         },
@@ -1941,8 +1941,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d007fd4rNdKB5L80JR",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa035uitdVgxC7ueUF1",
             "x-opencode-project": "global"
           }
         },
@@ -1970,8 +1970,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d008H1RxL1kTxEQ71b",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa036DosEVKw7w77ElA",
             "x-opencode-project": "global"
           }
         },
@@ -2001,8 +2001,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c01bOOC0ZHJS69laR2",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa037wvqDxFGT7VKUO1",
             "x-opencode-project": "global"
           }
         },
@@ -2027,8 +2027,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b01034v6OmXCFzj979",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa0381YR3O1eElRjepn",
             "x-opencode-project": "global"
           }
         },
@@ -2053,8 +2053,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b011G5uvDFP7gyEGIP",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa039rua41v5kPYtAPT",
             "x-opencode-project": "global"
           }
         },
@@ -2082,8 +2082,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b012azlI09h4GzbewQ",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa03aZqnjjCXnV6jBov",
             "x-opencode-project": "global"
           }
         },
@@ -2113,8 +2113,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c01e7RXSqkvu8DutcW",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa03bsccSgDDufePrQ3",
             "x-opencode-project": "global"
           }
         },
@@ -2138,8 +2138,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69004upnJMzzA35e2ly",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa03cKPizHQD2ohlyb8",
             "x-opencode-project": "global"
           },
           "compat": {
@@ -2171,8 +2171,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c014Jro6ZNgydth1Ta",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa03d4cqYhpbLXWCg80",
             "x-opencode-project": "global"
           }
         },
@@ -2202,8 +2202,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c01dCPmGX9VEbBc5MH",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa03eAVHuS6Te5Hu9wL",
             "x-opencode-project": "global"
           }
         },
@@ -2227,8 +2227,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69005dVGi7GJYPO3MIy",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa03fGQNHxppfz3jnP8",
             "x-opencode-project": "global"
           }
         },
@@ -2257,8 +2257,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c01c8a2RxYK0M6aEtS",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa0401Gqh2wMf4VrNJv",
             "x-opencode-project": "global"
           }
         },
@@ -2295,8 +2295,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d004g9RnE2UMiEXOvK",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa041UyF980ZRC5lvlS",
             "x-opencode-project": "global"
           }
         },
@@ -2326,8 +2326,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189b0046YnJbDCDdGHhUe",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa042uJj72fRO22NJCE",
             "x-opencode-project": "global"
           }
         },
@@ -2352,8 +2352,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c007K1Ur7mif1bbMw5",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa0437D1T63RS6egXIE",
             "x-opencode-project": "global"
           }
         },
@@ -2377,8 +2377,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69006dkWGLysgVUpN3Q",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa044Agn6gFprw4phTJ",
             "x-opencode-project": "global"
           }
         },
@@ -2402,8 +2402,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b690076aNyuev8ZS5E4R",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa045w4md2qmuMObpfd",
             "x-opencode-project": "global"
           },
           "compat": {
@@ -2431,8 +2431,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c008t0iTtDnCqBY7H2",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa046EoDWIXJ3GyV3an",
             "x-opencode-project": "global"
           }
         },
@@ -2456,8 +2456,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69008Hg9wuVmuMAVAm6",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa047ctWgw3bp9RvJDb",
             "x-opencode-project": "global"
           }
         },
@@ -2487,8 +2487,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c013hJAidJoQ23JNkA",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa048udNPEAOD83gzoY",
             "x-opencode-project": "global"
           }
         },
@@ -2512,8 +2512,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69009vHHdp7nSQnnPnt",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa049HIR3zF14d7MZse",
             "x-opencode-project": "global"
           }
         },
@@ -2553,8 +2553,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c03a7LeoODhLDcxiRJ",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa04a5Li1eLF9v47O97",
             "x-opencode-project": "global"
           }
         },
@@ -2594,8 +2594,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c039MBKcC4qtiHJD3J",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa04bmgFrJNVMLvfK1X",
             "x-opencode-project": "global"
           }
         },
@@ -2620,8 +2620,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c0090XcT4kt3oFEz47",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa04cxTcTtKPYqZLzm6",
             "x-opencode-project": "global"
           }
         },
@@ -2645,8 +2645,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6900aVEx7pZL33TWJcd",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa04dg3uf9uILSEpyhJ",
             "x-opencode-project": "global"
           }
         },
@@ -2670,8 +2670,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6900bcMXwfFSzPfuD2f",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa04eJ43d7Bi0YhmcIh",
             "x-opencode-project": "global"
           }
         },
@@ -2695,8 +2695,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6900cQ4RcqzgyHCcFTB",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa04fcZ7YCBcVLicoem",
             "x-opencode-project": "global"
           }
         },
@@ -2720,8 +2720,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6900dCn63Y7fNSJTctz",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fa050TGUzxFLalFeiov",
             "x-opencode-project": "global"
           }
         },
@@ -2745,8 +2745,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6900e8gN5CgkhHE2WT2",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb0017owez2u20DlPCR",
             "x-opencode-project": "global"
           }
         },
@@ -2770,8 +2770,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6900faL0b0fPDmIi1Xw",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb002Dl3lBwKogK32OH",
             "x-opencode-project": "global"
           }
         },
@@ -2795,8 +2795,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69010vF1i3RVbSJ5bj1",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb003nP9ewEfs6RHK4C",
             "x-opencode-project": "global"
           }
         },
@@ -2820,8 +2820,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69011ouT4aXAYxU1GoI",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb0040KsLrXdPQ9lXIB",
             "x-opencode-project": "global"
           }
         },
@@ -2845,8 +2845,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b690128P6t5rh6z59oTL",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb005ZZTQqg5xJR4N9J",
             "x-opencode-project": "global"
           }
         },
@@ -2870,8 +2870,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69013UVuOlahdFXwNKz",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb006mNGqZi8smWefcn",
             "x-opencode-project": "global"
           }
         },
@@ -2895,8 +2895,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69014Qauidx15NN02y5",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb007S42Qo03jHW6XvO",
             "x-opencode-project": "global"
           }
         },
@@ -2920,8 +2920,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b69015MoxDGzk3EvbuFI",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb008xIMGyg39uvjupq",
             "x-opencode-project": "global"
           }
         },
@@ -2945,8 +2945,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b690169qe52el9WICwVl",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb009LvxBEcdV3c7vIj",
             "x-opencode-project": "global"
           }
         },
@@ -2970,8 +2970,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b690177S5yM14cb5Fgrd",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb00aJH20oKmLm2c1fa",
             "x-opencode-project": "global"
           }
         },
@@ -2995,8 +2995,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a001ijgkLefzVpSD2t",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb00bkcJ631FvX3sA0z",
             "x-opencode-project": "global"
           },
           "compat": {
@@ -3023,8 +3023,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a0029TE6QiOW78mDgm",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb00cgc5M8bimUSh0oE",
             "x-opencode-project": "global"
           }
         },
@@ -3048,8 +3048,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a0034F8nEK9D5QBOf4",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb00d0PUTJ1zdFqraR3",
             "x-opencode-project": "global"
           }
         },
@@ -3073,8 +3073,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a004qY9j9B1D6MnON1",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb00eI8FQxs41hW99m8",
             "x-opencode-project": "global"
           }
         },
@@ -3106,8 +3106,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c016xlpuSpRDcBwlQp",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb00f4ViOAnzRu8mqiy",
             "x-opencode-project": "global"
           }
         },
@@ -3131,8 +3131,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a005IxieFzkn9KmsNa",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb0105IpG9KW26LSOyr",
             "x-opencode-project": "global"
           },
           "compat": {
@@ -3159,8 +3159,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a006WMMVBJme1ffoYp",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb011znAqtDnNHNvWQ2",
             "x-opencode-project": "global"
           }
         },
@@ -3188,8 +3188,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d009aBsAJTowS1cIiF",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01200szv67eyW4EXn",
             "x-opencode-project": "global"
           }
         },
@@ -3220,8 +3220,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c00f8wdZyeEHykg4IR",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb013VhV7wYN9uFQ8ce",
             "x-opencode-project": "global"
           }
         },
@@ -3250,8 +3250,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c00aj4yBS0FVd5UVSP",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb014yTxBS4QScZSRWI",
             "x-opencode-project": "global"
           }
         },
@@ -3281,8 +3281,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c01fh2GAiExwCGY9wM",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01516m3CEaK6u1JVA",
             "x-opencode-project": "global"
           }
         },
@@ -3310,8 +3310,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189d005kGSZqQ5FnZfHow",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb0160KATZkZYTfDiRg",
             "x-opencode-project": "global"
           }
         },
@@ -3340,8 +3340,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c01030H7Pb13Uhj33Z",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01707JoLqhVhM0hjH",
             "x-opencode-project": "global"
           }
         },
@@ -3365,8 +3365,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a007V0Zr3aImpT5aVN",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb018CZToYBynVFut9Y",
             "x-opencode-project": "global"
           }
         },
@@ -3390,8 +3390,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a0081N7wWQcAJITfr5",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb019KHUmEH9bbHWpym",
             "x-opencode-project": "global"
           }
         },
@@ -3415,8 +3415,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a0097fZuC6Jy3ESsnp",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01aq2uemprPCXwpmL",
             "x-opencode-project": "global"
           }
         },
@@ -3440,8 +3440,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a00aMyLUe4Ug2f1MYX",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01bCSD4jOeutuo75w",
             "x-opencode-project": "global"
           }
         },
@@ -3465,8 +3465,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a00b031BqEoKOMprs4",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01ceSylyivJrg4XBz",
             "x-opencode-project": "global"
           }
         },
@@ -3506,8 +3506,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f42189c03bg5dHbjDMrbmqpa",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01ddCyWggBhSyZk4z",
             "x-opencode-project": "global"
           }
         },
@@ -3531,8 +3531,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a00caIvMgvD5dQi0rD",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01e9PWlYBByahAr2q",
             "x-opencode-project": "global"
           }
         },
@@ -3556,8 +3556,8 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a00d2MUjFQqNMxCq9c",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb01fvwG9iNxOk7LeQ0",
             "x-opencode-project": "global"
           }
         },
@@ -3581,8 +3581,208 @@
           "headers": {
             "User-Agent": "opencode/1.19.0",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d90bde764ffe1EQmI52cQEXP6D",
-            "x-opencode-request": "msg_26f421b6a00etGVbO5ntGg0JCs",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb020Es5xTWXC6asMUx",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "gemini-3.8-flash-tts",
+          "name": "gemini-3.8-flash-tts",
+          "api": "google-generative-ai",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb02123rXlOX8stzYCw",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "gemini-3.8-flash-lite-tts",
+          "name": "gemini-3.8-flash-lite-tts",
+          "api": "google-generative-ai",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb022Z1K5CX9uYZXC35",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "voxtral-tts-3",
+          "name": "voxtral-tts-3",
+          "api": "openai-completions",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb023e1DLXOLKjnYTky",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "gemini-transcribe-1",
+          "name": "gemini-transcribe-1",
+          "api": "google-generative-ai",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb024ghr8Mk8YHHjhyN",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "voxtral-mini-transcribe-3",
+          "name": "voxtral-mini-transcribe-3",
+          "api": "openai-completions",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb025EAWPWmgV31zrZN",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "voxtral-small-transcribe-3",
+          "name": "voxtral-small-transcribe-3",
+          "api": "openai-completions",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb026NYf0bqbdrAkVTW",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "whisper-large-v3",
+          "name": "whisper-large-v3",
+          "api": "openai-completions",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb027onT3Rvr1vLIvn6",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "whisper-large-v3-turbo",
+          "name": "whisper-large-v3-turbo",
+          "api": "openai-completions",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/1.19.0",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
+            "x-opencode-request": "msg_275dcc9fb028f4cpB6TzgJclpo",
             "x-opencode-project": "global"
           }
         }
