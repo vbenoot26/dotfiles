@@ -6,7 +6,7 @@
     "@ff-labs/pi-fff": "^0.11.0",
     "pi-ask-user": "^0.16.0",
     "pi-copilot-auto": "^0.1.0",
-    "pi-free": "^2.9.0",
+    "pi-free": "^2.10.0",
     "pi-web-fetch": "^1.1.0"
   },
   "overrides": {

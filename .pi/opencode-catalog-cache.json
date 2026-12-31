@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-14T18:42:14.923Z",
+  "savedAt": "2026-12-31T09:45:14.116Z",
   "providers": {
     "opencode-free": {
       "baseUrl": "https://opencode.ai/inference/anthropic",
@@ -28,10 +28,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f9002cePjCIw1qP80Yy",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4167002qNxKkieOYcoWQD",
             "x-opencode-project": "global"
           }
         },
@@ -59,10 +59,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f90038KvKknyu7jKqss",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4167003H0Np5y0oh6fN61",
             "x-opencode-project": "global"
           }
         },
@@ -91,10 +91,10 @@
             "requiresReasoningContentOnAssistantMessages": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f9004Jj5D2LS6pHhrOA",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4167004ISOC30bSuBPEC7",
             "x-opencode-project": "global"
           }
         },
@@ -121,35 +121,10 @@
             "supportsMidConvoSystemMessages": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f9005WVRD5NXKH1pGIc",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "jev-1.13",
-          "name": "jev-1.13",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f9006TbonpdgYIImlqd",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4167005WTquUVjs2rzsm5",
             "x-opencode-project": "global"
           }
         },
@@ -177,10 +152,10 @@
             "supportsMidConvoEffort": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f90070UlCs6vybRB0Oe",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4167006o8dKJncCNd0flb",
             "x-opencode-project": "global"
           }
         },
@@ -203,10 +178,10 @@
           "contextWindow": 200000,
           "maxTokens": 64000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f9008SkOK34b9r0F3Gn",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168001zomCTuUv6KA9DG",
             "x-opencode-project": "global"
           }
         },
@@ -244,10 +219,10 @@
             "supportsMidConvoEffort": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9f9009SKYBvTRdULutY8",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168002fVdfyrK75j8Nmt",
             "x-opencode-project": "global"
           }
         },
@@ -270,10 +245,10 @@
           "contextWindow": 200000,
           "maxTokens": 64000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa001Ny3RRswKaIelAO",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680036GvAjKetG4n6aP",
             "x-opencode-project": "global"
           }
         },
@@ -299,10 +274,10 @@
             "forceAdaptiveThinking": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa002ql5kn09xLgmBvo",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168004B9HTmpxZlGTMHH",
             "x-opencode-project": "global"
           }
         },
@@ -329,10 +304,10 @@
             "supportsTemperature": false
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa003NXoMATHBTvv5VH",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680050LWLS78u6fr08V",
             "x-opencode-project": "global"
           }
         },
@@ -360,10 +335,10 @@
             "supportsMidConvoSystemMessages": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa004R1LJYcqi3lgVwD",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168006QuS7uGh4a2H92H",
             "x-opencode-project": "global"
           }
         },
@@ -392,10 +367,10 @@
             "supportsMidConvoEffort": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa005B61OrunlSuI6Pc",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168007p6E6qzlB4j8728",
             "x-opencode-project": "global"
           }
         },
@@ -424,10 +399,10 @@
             "supportsMidConvoEffort": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa006PFhM8JtyMjTOjy",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168008KRWGFUK1g1B8ad",
             "x-opencode-project": "global"
           }
         },
@@ -453,10 +428,10 @@
             "forceAdaptiveThinking": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa007VZXRoUFdX1qpby",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168009PZYyAv7tfXC33n",
             "x-opencode-project": "global"
           }
         },
@@ -483,10 +458,10 @@
             "supportsTemperature": false
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa0086yoOKjOZDFcZVG",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416800aez3IzlrdbPMudX",
             "x-opencode-project": "global"
           }
         },
@@ -515,10 +490,10 @@
             "supportsMidConvoEffort": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa009aj0gxRa2K0PZbT",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416800bblGi3Jlxp12ocu",
             "x-opencode-project": "global"
           }
         },
@@ -548,10 +523,10 @@
             "requiresReasoningContentOnAssistantMessages": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa00aw3p8mwTzhFl1j3",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416800cEbrmARg4LqM2C4",
             "x-opencode-project": "global"
           }
         },
@@ -580,10 +555,10 @@
             "requiresReasoningContentOnAssistantMessages": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa00b63siwVtcX4w6o0",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416800dmj95rnaMUFu00u",
             "x-opencode-project": "global"
           }
         },
@@ -606,10 +581,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa00c0l7MO5QBjuDnv8",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416800e1xjEbksdROSwLX",
             "x-opencode-project": "global"
           }
         },
@@ -632,10 +607,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa00d7TmRJWj07jbvdy",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416800f1ay0KZvk8LPvLL",
             "x-opencode-project": "global"
           }
         },
@@ -658,10 +633,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa00emTpUEedWMVs1O7",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680106uZnFdJ05Lz0uy",
             "x-opencode-project": "global"
           }
         },
@@ -684,10 +659,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa00fvTp74IscaxF7kN",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168011Z57RhXv02GchdT",
             "x-opencode-project": "global"
           }
         },
@@ -710,10 +685,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa010iXe1y7GKwgTQvT",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168012ecF4XAjm9dx7YN",
             "x-opencode-project": "global"
           }
         },
@@ -736,10 +711,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa011tOaAi2bvOfcYgl",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168013d7EPUtxyEaimZK",
             "x-opencode-project": "global"
           }
         },
@@ -766,10 +741,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa012KVOCT4Bn8YZ7QI",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168014OWRO6tskrVClFn",
             "x-opencode-project": "global"
           }
         },
@@ -797,10 +772,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa013ENzN2ryFlO0sH4",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168015jS6ThPyY3J5CiC",
             "x-opencode-project": "global"
           }
         },
@@ -827,10 +802,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa014ETvIFOlZw2EAsO",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168016DeM3mbH73wYj1v",
             "x-opencode-project": "global"
           }
         },
@@ -857,10 +832,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa015GpxTBBcHobeWCv",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168017ft8v46nxW0RrtC",
             "x-opencode-project": "global"
           }
         },
@@ -887,10 +862,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa0162ermI0IFAqLYUh",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168018vddlrl2irXQa5Z",
             "x-opencode-project": "global"
           }
         },
@@ -917,10 +892,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa017ALDXKfFlfFyE1s",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168019XSvsqE1mwbGmMH",
             "x-opencode-project": "global"
           }
         },
@@ -947,10 +922,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa018FaSr2j75TlO0B8",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416801aZVY6AHZUvIA358",
             "x-opencode-project": "global"
           }
         },
@@ -977,10 +952,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa019h83CI150eyfLj0",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416801bzLBqIYBhNpyQwn",
             "x-opencode-project": "global"
           }
         },
@@ -1007,10 +982,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa01a30qzrrZh5TZHno",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416801cWoszij7XV5GlnY",
             "x-opencode-project": "global"
           }
         },
@@ -1037,10 +1012,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa01bpmPkfr0vMVI1X1",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416801dprQv35wvFNGEAo",
             "x-opencode-project": "global"
           }
         },
@@ -1067,10 +1042,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa01cNGutYYmFoyWjhe",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416801euHt0qL8yRnfY6T",
             "x-opencode-project": "global"
           }
         },
@@ -1092,10 +1067,10 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa01d0rorajbJpNLGRd",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416801fRnTMX9kDsxat16",
             "x-opencode-project": "global"
           },
           "compat": {
@@ -1135,10 +1110,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa01erV1Oiw74vJHE6J",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168020yOMU1TGknbLuG9",
             "x-opencode-project": "global"
           }
         },
@@ -1166,10 +1141,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa01fm6So4Lo8Rj0xOU",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168021KJ91vEd8Qs5SFh",
             "x-opencode-project": "global"
           }
         },
@@ -1196,10 +1171,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa020JWMAxz0WmulASs",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168022IzNhdBbMlyF2o7",
             "x-opencode-project": "global"
           }
         },
@@ -1227,10 +1202,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa021bdzlR7sih5IYV2",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168023giN8hit0dIdo7u",
             "x-opencode-project": "global"
           }
         },
@@ -1267,10 +1242,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa022eK4Uqp0oCjDaQI",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680246MNoua5hxMkTV4",
             "x-opencode-project": "global"
           }
         },
@@ -1297,10 +1272,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa0232yU9On3zfmCCyM",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680257TKxVEXU1gsSKj",
             "x-opencode-project": "global"
           }
         },
@@ -1338,10 +1313,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa024YrFW5nW5XoHo1q",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168026WVQ5iLn651Ve86",
             "x-opencode-project": "global"
           }
         },
@@ -1379,10 +1354,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa025JFRZhe1LxBpAaE",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168027NOV0vq6UW4N56X",
             "x-opencode-project": "global"
           }
         },
@@ -1420,10 +1395,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa026RnSBxNliid24Do",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168028DXmudBEE4Qqi3n",
             "x-opencode-project": "global"
           }
         },
@@ -1461,10 +1436,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa027uJtgFoUGO5mUbB",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168029qUx38E1PSo5fnO",
             "x-opencode-project": "global"
           }
         },
@@ -1502,10 +1477,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa028ZLiegEztRfU3sg",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416802aJEbqxNrSCGifcl",
             "x-opencode-project": "global"
           }
         },
@@ -1543,10 +1518,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa029a5TV5LBb4K4NNl",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416802bAx4EnI8fMBtu05",
             "x-opencode-project": "global"
           }
         },
@@ -1584,39 +1559,11 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa02a5NTIsgwg44DYqu",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416802ctYJarx34goh9o7",
             "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gpt-image-2.5-sunburst",
-          "name": "gpt-image-2.5-sunburst",
-          "api": "openai-responses",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa02bEO9aVcZPxDYhJF",
-            "x-opencode-project": "global"
-          },
-          "compat": {
-            "sessionAffinityFormat": "openai-nosession"
           }
         },
         {
@@ -1650,10 +1597,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa02cCWzfoClXZdZ7qO",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416802d4EFloZUBqtxkIf",
             "x-opencode-project": "global"
           }
         },
@@ -1688,10 +1635,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa02dIETkVTsc5trfbt",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416802eEl4l8HSFQRyhnB",
             "x-opencode-project": "global"
           }
         },
@@ -1726,10 +1673,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa02em1bYkoklMoe5XP",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416802fCbSMV7O8zfvBd8",
             "x-opencode-project": "global"
           }
         },
@@ -1756,10 +1703,10 @@
             "supportsReasoningEffort": false
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa02fplNuXyi9v76byv",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168030fsG4IWC891F7Iz",
             "x-opencode-project": "global"
           }
         },
@@ -1789,10 +1736,10 @@
             "supportsMidConvoToolAdditions": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa030PT8aiz3vnzhi07",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168031KTA9r99DN9wLC6",
             "x-opencode-project": "global"
           }
         },
@@ -1819,10 +1766,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa031g2F5Qb3oDTQA02",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168032T81V6CFJvuxbJt",
             "x-opencode-project": "global"
           }
         },
@@ -1850,10 +1797,10 @@
             "supportsLongCacheRetention": false
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa032li7eETgh74K1j7",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168033jSvxWf1kC4u2MA",
             "x-opencode-project": "global"
           }
         },
@@ -1881,10 +1828,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa0335rQAi8a4rLnz9J",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168034do2jq372eUZ0UE",
             "x-opencode-project": "global"
           }
         },
@@ -1910,10 +1857,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa034tmojyBknQQ7dav",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168035e8aX1g4Uxj0UP0",
             "x-opencode-project": "global"
           }
         },
@@ -1939,10 +1886,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa035uitdVgxC7ueUF1",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168036IN9X5N1i1IAGiK",
             "x-opencode-project": "global"
           }
         },
@@ -1968,10 +1915,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa036DosEVKw7w77ElA",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168037AkTLShiBMEY0Iz",
             "x-opencode-project": "global"
           }
         },
@@ -1999,10 +1946,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa037wvqDxFGT7VKUO1",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416803821avwxetoL5dzw",
             "x-opencode-project": "global"
           }
         },
@@ -2025,10 +1972,10 @@
           "contextWindow": 262144,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa0381YR3O1eElRjepn",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168039wREJqDMtl7yK0O",
             "x-opencode-project": "global"
           }
         },
@@ -2051,10 +1998,10 @@
           "contextWindow": 262144,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa039rua41v5kPYtAPT",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416803aTaDqWQdYDnXQA0",
             "x-opencode-project": "global"
           }
         },
@@ -2080,10 +2027,10 @@
             "allowEmptySignature": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa03aZqnjjCXnV6jBov",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416803bsmohVImem6FWAL",
             "x-opencode-project": "global"
           }
         },
@@ -2111,39 +2058,11 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa03bsccSgDDufePrQ3",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416803c4a3VjxRFAw5JTc",
             "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gpt-live-1",
-          "name": "gpt-live-1",
-          "api": "openai-responses",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa03cKPizHQD2ohlyb8",
-            "x-opencode-project": "global"
-          },
-          "compat": {
-            "sessionAffinityFormat": "openai-nosession"
           }
         },
         {
@@ -2169,10 +2088,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa03d4cqYhpbLXWCg80",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416803d5OOUMyOADQrTT5",
             "x-opencode-project": "global"
           }
         },
@@ -2200,35 +2119,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa03eAVHuS6Te5Hu9wL",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "jev-1.13-free",
-          "name": "jev-1.13-free",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa03fGQNHxppfz3jnP8",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416803etauLT7ZCiyhEaT",
             "x-opencode-project": "global"
           }
         },
@@ -2255,10 +2149,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa0401Gqh2wMf4VrNJv",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416803fgVizfj9LmrEhL3",
             "x-opencode-project": "global"
           }
         },
@@ -2293,10 +2187,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa041UyF980ZRC5lvlS",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168040ezXVNBKgdorxt1",
             "x-opencode-project": "global"
           }
         },
@@ -2324,10 +2218,10 @@
             "supportsMidConvoEffort": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa042uJj72fRO22NJCE",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168041186pbRmIQxWOXA",
             "x-opencode-project": "global"
           }
         },
@@ -2350,64 +2244,11 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa0437D1T63RS6egXIE",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168042lb9049fDYkQEYI",
             "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gemini-decision-1",
-          "name": "gemini-decision-1",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa044Agn6gFprw4phTJ",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gpt-6-luna-decision",
-          "name": "gpt-6-luna-decision",
-          "api": "openai-responses",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa045w4md2qmuMObpfd",
-            "x-opencode-project": "global"
-          },
-          "compat": {
-            "sessionAffinityFormat": "openai-nosession"
           }
         },
         {
@@ -2429,35 +2270,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa046EoDWIXJ3GyV3an",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gemini-nano-banana-2.1",
-          "name": "gemini-nano-banana-2.1",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa047ctWgw3bp9RvJDb",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168043NJB4lgCZix5yyZ",
             "x-opencode-project": "global"
           }
         },
@@ -2485,35 +2301,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa048udNPEAOD83gzoY",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "grok-imagine-image-2.0",
-          "name": "grok-imagine-image-2.0",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa049HIR3zF14d7MZse",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168044gThv9K39UNmJLX",
             "x-opencode-project": "global"
           }
         },
@@ -2551,10 +2342,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa04a5Li1eLF9v47O97",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168045KD0OdQELUK34Se",
             "x-opencode-project": "global"
           }
         },
@@ -2592,10 +2383,10 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa04bmgFrJNVMLvfK1X",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680463MryX48WyCvLwu",
             "x-opencode-project": "global"
           }
         },
@@ -2618,463 +2409,10 @@
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa04cxTcTtKPYqZLzm6",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "seedance-2.5",
-          "name": "seedance-2.5",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa04dg3uf9uILSEpyhJ",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "text-embedding-3-small",
-          "name": "text-embedding-3-small",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa04eJ43d7Bi0YhmcIh",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "text-embedding-3-large",
-          "name": "text-embedding-3-large",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa04fcZ7YCBcVLicoem",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gemini-embedding-001",
-          "name": "gemini-embedding-001",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fa050TGUzxFLalFeiov",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gemini-embedding-2",
-          "name": "gemini-embedding-2",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb0017owez2u20DlPCR",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "codestral-embed",
-          "name": "codestral-embed",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb002Dl3lBwKogK32OH",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "mistral-embed",
-          "name": "mistral-embed",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb003nP9ewEfs6RHK4C",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "qwen3-embedding-8b",
-          "name": "qwen3-embedding-8b",
-          "api": "anthropic-messages",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb0040KsLrXdPQ9lXIB",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "bge-m3",
-          "name": "bge-m3",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb005ZZTQqg5xJR4N9J",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "cohere-embed-v5-fast",
-          "name": "cohere-embed-v5-fast",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb006mNGqZi8smWefcn",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "cohere-embed-v5-pro",
-          "name": "cohere-embed-v5-pro",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb007S42Qo03jHW6XvO",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "voyage-4",
-          "name": "voyage-4",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb008xIMGyg39uvjupq",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "voyage-code-4",
-          "name": "voyage-code-4",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb009LvxBEcdV3c7vIj",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gemini-omni-1.2-flash",
-          "name": "gemini-omni-1.2-flash",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb00aJH20oKmLm2c1fa",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gpt-live-1.1",
-          "name": "gpt-live-1.1",
-          "api": "openai-responses",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb00bkcJ631FvX3sA0z",
-            "x-opencode-project": "global"
-          },
-          "compat": {
-            "sessionAffinityFormat": "openai-nosession"
-          }
-        },
-        {
-          "id": "jev-1.14",
-          "name": "jev-1.14",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb00cgc5M8bimUSh0oE",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "grok-imagine-video-1.5",
-          "name": "grok-imagine-video-1.5",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb00d0PUTJ1zdFqraR3",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "grok-imagine-video-1.5-lite",
-          "name": "grok-imagine-video-1.5-lite",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb00eI8FQxs41hW99m8",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680473UuO593OWvZUe0",
             "x-opencode-project": "global"
           }
         },
@@ -3104,92 +2442,10 @@
             "supportsMidConvoToolAdditions": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb00f4ViOAnzRu8mqiy",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gpt-transcribe",
-          "name": "gpt-transcribe",
-          "api": "openai-responses",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb0105IpG9KW26LSOyr",
-            "x-opencode-project": "global"
-          },
-          "compat": {
-            "sessionAffinityFormat": "openai-nosession"
-          }
-        },
-        {
-          "id": "grok-voice-transcribe-2.0",
-          "name": "grok-voice-transcribe-2.0",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb011znAqtDnNHNvWQ2",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "api": "openai-responses",
-          "baseUrl": "https://opencode.ai/inference/openai/v1",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 4194304,
-          "maxTokens": 4194304,
-          "compat": {
-            "sessionAffinityFormat": "openai-nosession"
-          },
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01200szv67eyW4EXn",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168048i1uT2IefOM8oSK",
             "x-opencode-project": "global"
           }
         },
@@ -3218,10 +2474,10 @@
             "requiresReasoningContentOnAssistantMessages": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb013VhV7wYN9uFQ8ce",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168049wY4JwR0Xl9Hab5",
             "x-opencode-project": "global"
           }
         },
@@ -3248,10 +2504,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb014yTxBS4QScZSRWI",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416804aYvxD3jPwV6THvp",
             "x-opencode-project": "global"
           }
         },
@@ -3279,10 +2535,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01516m3CEaK6u1JVA",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416804bYNrFZcL8z7siWP",
             "x-opencode-project": "global"
           }
         },
@@ -3308,10 +2564,10 @@
             "sessionAffinityFormat": "openai-nosession"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb0160KATZkZYTfDiRg",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416804cnawb26SqdOwPYT",
             "x-opencode-project": "global"
           }
         },
@@ -3338,135 +2594,10 @@
             "maxTokensField": "max_tokens"
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01707JoLqhVhM0hjH",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "seedance-2.5-flash",
-          "name": "seedance-2.5-flash",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb018CZToYBynVFut9Y",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "veo-3.1",
-          "name": "veo-3.1",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb019KHUmEH9bbHWpym",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "veo-3.1-fast",
-          "name": "veo-3.1-fast",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01aq2uemprPCXwpmL",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gemini-nano-banana-3",
-          "name": "gemini-nano-banana-3",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01bCSD4jOeutuo75w",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "seedream-5.5",
-          "name": "seedream-5.5",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01ceSylyivJrg4XBz",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416804dOURZuBOq1IV4Fu",
             "x-opencode-project": "global"
           }
         },
@@ -3504,16 +2635,16 @@
             "supportsOpenAIGrammarTools": true
           },
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01ddCyWggBhSyZk4z",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416804eXkHeap9cIFubQs",
             "x-opencode-project": "global"
           }
         },
         {
-          "id": "grok-voice-tts-1.0",
-          "name": "grok-voice-tts-1.0",
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "deepseek-v4.1-flash-fast",
           "api": "openai-completions",
           "baseUrl": "https://opencode.ai/inference/v1",
           "reasoning": true,
@@ -3529,66 +2660,16 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01e9PWlYBByahAr2q",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d416804fR7ZIycqhBw4HD2",
             "x-opencode-project": "global"
           }
         },
         {
-          "id": "sonic-3",
-          "name": "sonic-3",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb01fvwG9iNxOk7LeQ0",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "kokoro-82m",
-          "name": "kokoro-82m",
-          "api": "openai-completions",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb020Es5xTWXC6asMUx",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "gemini-3.8-flash-tts",
-          "name": "gemini-3.8-flash-tts",
+          "id": "gemini-helium",
+          "name": "gemini-helium",
           "api": "google-generative-ai",
           "baseUrl": "https://opencode.ai/inference/v1",
           "reasoning": true,
@@ -3604,41 +2685,16 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb02123rXlOX8stzYCw",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168050q5eZKqXcZ4x5lS",
             "x-opencode-project": "global"
           }
         },
         {
-          "id": "gemini-3.8-flash-lite-tts",
-          "name": "gemini-3.8-flash-lite-tts",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb022Z1K5CX9uYZXC35",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "voxtral-tts-3",
-          "name": "voxtral-tts-3",
+          "id": "muse-ember-1.1",
+          "name": "muse-ember-1.1",
           "api": "openai-completions",
           "baseUrl": "https://opencode.ai/inference/v1",
           "reasoning": true,
@@ -3654,41 +2710,16 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb023e1DLXOLKjnYTky",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168051SUneidXFYYDAvP",
             "x-opencode-project": "global"
           }
         },
         {
-          "id": "gemini-transcribe-1",
-          "name": "gemini-transcribe-1",
-          "api": "google-generative-ai",
-          "baseUrl": "https://opencode.ai/inference/v1",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 1,
-            "output": 1,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 32000,
-          "headers": {
-            "User-Agent": "opencode/1.19.0",
-            "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb024ghr8Mk8YHHjhyN",
-            "x-opencode-project": "global"
-          }
-        },
-        {
-          "id": "voxtral-mini-transcribe-3",
-          "name": "voxtral-mini-transcribe-3",
+          "id": "minimax-m3.1-flash",
+          "name": "minimax-m3.1-flash",
           "api": "openai-completions",
           "baseUrl": "https://opencode.ai/inference/v1",
           "reasoning": true,
@@ -3704,16 +2735,16 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb025EAWPWmgV31zrZN",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168052Tfxa0WkYE2fpom",
             "x-opencode-project": "global"
           }
         },
         {
-          "id": "voxtral-small-transcribe-3",
-          "name": "voxtral-small-transcribe-3",
+          "id": "hy4",
+          "name": "hy4",
           "api": "openai-completions",
           "baseUrl": "https://opencode.ai/inference/v1",
           "reasoning": true,
@@ -3729,16 +2760,16 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb026NYf0bqbdrAkVTW",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168053Ab8BO7eP48fN3b",
             "x-opencode-project": "global"
           }
         },
         {
-          "id": "whisper-large-v3",
-          "name": "whisper-large-v3",
+          "id": "nemotron-3.5-super-vl",
+          "name": "nemotron-3.5-super-vl",
           "api": "openai-completions",
           "baseUrl": "https://opencode.ai/inference/v1",
           "reasoning": true,
@@ -3754,17 +2785,17 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb027onT3Rvr1vLIvn6",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168054Za2S37CYtGpBdL",
             "x-opencode-project": "global"
           }
         },
         {
-          "id": "whisper-large-v3-turbo",
-          "name": "whisper-large-v3-turbo",
-          "api": "openai-completions",
+          "id": "claude-opus-5-6",
+          "name": "claude-opus-5-6",
+          "api": "anthropic-messages",
           "baseUrl": "https://opencode.ai/inference/v1",
           "reasoning": true,
           "input": [
@@ -3779,10 +2810,60 @@
           "contextWindow": 200000,
           "maxTokens": 32000,
           "headers": {
-            "User-Agent": "opencode/1.19.0",
+            "User-Agent": "opencode/latest/2.4.2/cli",
             "x-opencode-client": "cli",
-            "x-opencode-session": "ses_d8a233606ffeeA8LaATC01ucIX",
-            "x-opencode-request": "msg_275dcc9fb028f4cpB6TzgJclpo",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168055vyPJhA03IK2SFD",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "claude-sonnet-5-6",
+          "name": "claude-sonnet-5-6",
+          "api": "anthropic-messages",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 1,
+            "output": 1,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/latest/2.4.2/cli",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d4168056mFDfRqsWtxqNdq",
+            "x-opencode-project": "global"
+          }
+        },
+        {
+          "id": "crux-alpha-free",
+          "name": "crux-alpha-free",
+          "api": "openai-completions",
+          "baseUrl": "https://opencode.ai/inference/v1",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "headers": {
+            "User-Agent": "opencode/latest/2.4.2/cli",
+            "x-opencode-client": "cli",
+            "x-opencode-session": "ses_d3482be98ffeBw8OyMa4CcsCQr",
+            "x-opencode-request": "msg_2cb7d41680578IoB0Ie30TziwG",
             "x-opencode-project": "global"
           }
         }

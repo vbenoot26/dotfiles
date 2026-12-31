@@ -352,3 +352,478 @@
 [2026-12-14T18:43:04.700Z] [DEBUG] [pid 13235] [native-provider] [llm7] persisting 2/3 models (free view)
 [2026-12-14T18:43:04.773Z] [WARN] [pid 13235] [native-provider] [native-model-refresh] refresh incomplete; catalogs stay as-is until the next refresh {"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab"]}
 [2026-12-14T18:43:04.773Z] [INFO] [pid 13235] [session-start-metrics] session_start native-model-refresh-retry-3 detached complete: 83ms
+[2026-12-14T18:51:22.620Z] [INFO] [pid 591117] [pi-free] [pi-free] Initializing (global free-only: true)
+[2026-12-14T18:51:22.621Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered kilo with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.626Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered ollama-cloud with global toggle (0 free, 20 total)
+[2026-12-14T18:51:22.626Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered cline with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.627Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered zenmux with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.627Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered llm7 with global toggle (2 free, 3 total)
+[2026-12-14T18:51:22.627Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered deepinfra with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.627Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered sambanova with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.627Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered novita with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered venice with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered infron with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered merge with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered commandcode with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered fastrouter with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered requesty with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered stepfun with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered gmi with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered agnes with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.628Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered routeway with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.629Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered opengateway with global toggle (1 free, 10 total)
+[2026-12-14T18:51:22.629Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered tokenrouter with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.629Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered anyapi with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.629Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered bai with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.629Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered orcarouter with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.630Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered xkiro with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.630Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered inferx with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.630Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered amd-tokenlab with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.630Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered trustedrouter with global toggle (0 free, 0 total)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] Registered opencode-free with global toggle (11 free, 128 total)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [built-in-toggle] [built-in-toggle] opencode-free: cache-sync 128 models (11 free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] Applying initial free-only filter
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] kilo: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] ollama-cloud: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] cline: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] zenmux: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] llm7: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] deepinfra: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] sambanova: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] novita: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] venice: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] infron: invalidated native model filter (free)
+[2026-12-14T18:51:22.632Z] [INFO] [pid 591117] [pi-free] [pi-free] merge: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] commandcode: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] fastrouter: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] requesty: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] stepfun: invalidated native model filter (all)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] gmi: invalidated native model filter (all)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] agnes: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] routeway: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] opengateway: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] tokenrouter: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] anyapi: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] bai: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] orcarouter: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] xkiro: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] inferx: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] amd-tokenlab: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] trustedrouter: invalidated native model filter (free)
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] opencode-free: filtered to 11 free models
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [startup-timing] [pi-free] startup complete in 20ms (from first module load; module graph 7ms) {"runId":"6fed9643","totalMs":20,"moduleGraphMs":7,"origin":"first-module-load","providers":27,"cacheHits":0,"networkFetches":0,"networkMsTotal":0,"cacheNetwork":[],"sessionStartHandlers":[],"detachedSessionWork":[],"failures":[],"slowest":[{"provider":"kilo","durationMs":9,"success":true},{"provider":"ollama","durationMs":9,"success":true},{"provider":"cline","durationMs":3,"success":true},{"provider":"zenmux","durationMs":3,"success":true},{"provider":"llm7","durationMs":3,"success":true}]}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: kilo {"durationMs":9,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: ollama {"durationMs":9,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: cline {"durationMs":3,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: zenmux {"durationMs":3,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: llm7 {"durationMs":3,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: deepinfra {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: sambanova {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: novita {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: venice {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: infron {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: merge {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: commandCode {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: fastrouter {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: requesty {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: stepfun {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: gmi {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: agnes {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: routeway {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: opengateway {"durationMs":2,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: tokenRouter {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: anyapi {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: bai {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: orcarouter {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: xkiro {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: inferx {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: amdTokenlab {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [DEBUG] [pid 591117] [startup-timing] [pi-free] provider setup: trustedrouter {"durationMs":0,"success":true}
+[2026-12-14T18:51:22.633Z] [INFO] [pid 591117] [pi-free] [pi-free] Loaded with 28 providers
+[2026-12-14T18:51:22.635Z] [INFO] [pid 591117] [config] Config saved {"path":"/home/vincentb/.pi/free.json","keys":["free_only"]}
+[2026-12-14T18:51:22.637Z] [INFO] [pid 591117] [pi-ai-loader] pi-ai fast path unavailable; used fallback {"entry":"compat","code":"ERR_MODULE_NOT_FOUND","fastPathRoot":null,"recovered":"on-disk","resolvedRoot":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai","resolvedFile":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js"}
+[2026-12-14T18:51:23.163Z] [INFO] [pid 591117] [session-start-metrics] session_start opencode-readiness handler return: 0ms
+[2026-12-14T18:51:23.163Z] [INFO] [pid 591117] [session-start-metrics] session_start opencode-readiness-detached detached complete: 0ms
+[2026-12-14T18:51:23.176Z] [INFO] [pid 591117] [session-start-metrics] session_start openrouter-free-view handler complete: 12ms
+[2026-12-14T18:51:23.177Z] [INFO] [pid 591117] [session-start-metrics] session_start native-model-refresh handler complete: 0ms
+[2026-12-14T18:51:23.178Z] [INFO] [pid 591117] [session-start-metrics] session_start ollama-cloud handler complete: 0ms
+[2026-12-14T18:51:23.178Z] [INFO] [pid 591117] [session-start-metrics] session_start deepinfra-auto-probe handler return: 0ms
+[2026-12-14T18:51:23.178Z] [INFO] [pid 591117] [session-start-metrics] session_start sambanova-auto-probe handler return: 0ms
+[2026-12-14T18:51:23.178Z] [INFO] [pid 591117] [session-start-metrics] session_start novita-auto-probe handler return: 0ms
+[2026-12-14T18:51:23.178Z] [INFO] [pid 591117] [session-start-metrics] session_start routeway-auto-probe handler return: 0ms
+[2026-12-14T18:51:23.181Z] [DEBUG] [pid 591117] [built-in-toggle] [built-in-toggle] opencode-free: no saved model to restore {"run":"d03a11b4","contextProvider":"llm7","contextModelId":"default"}
+[2026-12-14T18:51:23.197Z] [INFO] [pid 591117] [session-start-metrics] session_start built-in-toggle handler complete: 19ms
+[2026-12-14T18:51:23.197Z] [INFO] [pid 591117] [session-start-metrics] session_start built-in-toggle-restore-opencode-free detached complete: 16ms
+[2026-12-14T18:51:23.199Z] [INFO] [pid 591117] [session-start-metrics] session_start deepinfra-auto-probe-detached detached complete: 21ms
+[2026-12-14T18:51:23.199Z] [INFO] [pid 591117] [session-start-metrics] session_start sambanova-auto-probe-detached detached complete: 22ms
+[2026-12-14T18:51:23.200Z] [INFO] [pid 591117] [session-start-metrics] session_start novita-auto-probe-detached detached complete: 22ms
+[2026-12-14T18:51:23.206Z] [INFO] [pid 591117] [session-start-metrics] session_start routeway-auto-probe-detached detached complete: 28ms
+[2026-12-14T18:51:23.212Z] [DEBUG] [pid 591117] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-14T18:51:23.218Z] [INFO] [pid 591117] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":1,"providers":["kilo","ollama-cloud","cline","zenmux","llm7","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-14T18:51:23.224Z] [DEBUG] [pid 591117] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-14T18:51:23.481Z] [INFO] [pid 591117] [built-in-toggle] [built-in-toggle] opencode-free: endpoint refresh 10/84 free models
+[2026-12-14T18:51:23.481Z] [INFO] [pid 591117] [session-start-metrics] session_start built-in-toggle-refresh-opencode-free detached complete: 284ms
+[2026-12-14T18:51:28.227Z] [DEBUG] [pid 591117] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-14T18:51:28.260Z] [INFO] [pid 591117] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":2,"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-14T18:51:28.261Z] [INFO] [pid 591117] [session-start-metrics] session_start native-model-refresh-retry-1 detached complete: 40ms
+[2026-12-28T08:38:38.140Z] [INFO] [pid 9095] [pi-free] [pi-free] Initializing (global free-only: true)
+[2026-12-28T08:38:38.141Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered kilo with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.147Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered ollama-cloud with global toggle (0 free, 20 total)
+[2026-12-28T08:38:38.147Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered cline with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.147Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered zenmux with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.147Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered llm7 with global toggle (2 free, 3 total)
+[2026-12-28T08:38:38.147Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered deepinfra with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered sambanova with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered novita with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered venice with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered infron with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered merge with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered commandcode with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered fastrouter with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered requesty with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered stepfun with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered gmi with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered agnes with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.148Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered routeway with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered opengateway with global toggle (1 free, 10 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered tokenrouter with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered anyapi with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered bai with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered orcarouter with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered xkiro with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered inferx with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered amd-tokenlab with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.149Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered trustedrouter with global toggle (0 free, 0 total)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] Registered opencode-free with global toggle (10 free, 84 total)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [built-in-toggle] [built-in-toggle] opencode-free: cache-sync 84 models (10 free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] Applying initial free-only filter
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] kilo: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] ollama-cloud: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] cline: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] zenmux: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] llm7: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] deepinfra: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] sambanova: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] novita: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] venice: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] infron: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] merge: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] commandcode: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] fastrouter: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] requesty: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] stepfun: invalidated native model filter (all)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] gmi: invalidated native model filter (all)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] agnes: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] routeway: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] opengateway: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] tokenrouter: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] anyapi: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] bai: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] orcarouter: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] xkiro: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] inferx: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] amd-tokenlab: invalidated native model filter (free)
+[2026-12-28T08:38:38.152Z] [INFO] [pid 9095] [pi-free] [pi-free] trustedrouter: invalidated native model filter (free)
+[2026-12-28T08:38:38.153Z] [INFO] [pid 9095] [pi-free] [pi-free] opencode-free: filtered to 10 free models
+[2026-12-28T08:38:38.153Z] [INFO] [pid 9095] [startup-timing] [pi-free] startup complete in 15ms (from first module load; module graph 1ms) {"runId":"ada8c07e","totalMs":15,"moduleGraphMs":1,"origin":"first-module-load","providers":27,"cacheHits":0,"networkFetches":0,"networkMsTotal":0,"cacheNetwork":[],"sessionStartHandlers":[],"detachedSessionWork":[],"failures":[],"slowest":[{"provider":"kilo","durationMs":8,"success":true},{"provider":"ollama","durationMs":8,"success":true},{"provider":"cline","durationMs":2,"success":true},{"provider":"zenmux","durationMs":2,"success":true},{"provider":"llm7","durationMs":2,"success":true}]}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: kilo {"durationMs":8,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: ollama {"durationMs":8,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: cline {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: zenmux {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: llm7 {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: deepinfra {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: sambanova {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: novita {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: venice {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: infron {"durationMs":2,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: merge {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: commandCode {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: fastrouter {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: requesty {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: stepfun {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: gmi {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: agnes {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: routeway {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: opengateway {"durationMs":1,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: tokenRouter {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: anyapi {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: bai {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: orcarouter {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: xkiro {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: inferx {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: amdTokenlab {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [DEBUG] [pid 9095] [startup-timing] [pi-free] provider setup: trustedrouter {"durationMs":0,"success":true}
+[2026-12-28T08:38:38.153Z] [INFO] [pid 9095] [pi-free] [pi-free] Loaded with 28 providers
+[2026-12-28T08:38:38.155Z] [INFO] [pid 9095] [config] Config saved {"path":"/home/vincentb/.pi/free.json","keys":["free_only"]}
+[2026-12-28T08:38:38.156Z] [INFO] [pid 9095] [pi-ai-loader] pi-ai fast path unavailable; used fallback {"entry":"compat","code":"ERR_MODULE_NOT_FOUND","fastPathRoot":null,"recovered":"on-disk","resolvedRoot":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai","resolvedFile":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js"}
+[2026-12-28T08:38:38.354Z] [WARN] [pid 9095] [native-provider] Stale llm7 models store {"ageMs":1172830127,"ageDays":13.6,"modelCount":2}
+[2026-12-28T08:38:38.600Z] [INFO] [pid 9095] [session-start-metrics] session_start opencode-readiness handler return: 0ms
+[2026-12-28T08:38:38.600Z] [INFO] [pid 9095] [session-start-metrics] session_start opencode-readiness-detached detached complete: 0ms
+[2026-12-28T08:38:38.611Z] [INFO] [pid 9095] [session-start-metrics] session_start openrouter-free-view handler complete: 11ms
+[2026-12-28T08:38:38.613Z] [INFO] [pid 9095] [session-start-metrics] session_start native-model-refresh handler complete: 0ms
+[2026-12-28T08:38:38.613Z] [INFO] [pid 9095] [session-start-metrics] session_start ollama-cloud handler complete: 0ms
+[2026-12-28T08:38:38.613Z] [INFO] [pid 9095] [session-start-metrics] session_start deepinfra-auto-probe handler return: 0ms
+[2026-12-28T08:38:38.613Z] [INFO] [pid 9095] [session-start-metrics] session_start sambanova-auto-probe handler return: 0ms
+[2026-12-28T08:38:38.613Z] [INFO] [pid 9095] [session-start-metrics] session_start novita-auto-probe handler return: 0ms
+[2026-12-28T08:38:38.613Z] [INFO] [pid 9095] [session-start-metrics] session_start routeway-auto-probe handler return: 0ms
+[2026-12-28T08:38:38.616Z] [DEBUG] [pid 9095] [built-in-toggle] [built-in-toggle] opencode-free: no saved model to restore {"run":"e2f5ab2e","contextProvider":"llm7","contextModelId":"default"}
+[2026-12-28T08:38:38.622Z] [INFO] [pid 9095] [session-start-metrics] session_start built-in-toggle handler complete: 8ms
+[2026-12-28T08:38:38.622Z] [INFO] [pid 9095] [session-start-metrics] session_start built-in-toggle-restore-opencode-free detached complete: 6ms
+[2026-12-28T08:38:38.623Z] [INFO] [pid 9095] [session-start-metrics] session_start deepinfra-auto-probe-detached detached complete: 10ms
+[2026-12-28T08:38:38.623Z] [INFO] [pid 9095] [session-start-metrics] session_start sambanova-auto-probe-detached detached complete: 10ms
+[2026-12-28T08:38:38.624Z] [INFO] [pid 9095] [session-start-metrics] session_start novita-auto-probe-detached detached complete: 10ms
+[2026-12-28T08:38:38.634Z] [INFO] [pid 9095] [session-start-metrics] session_start routeway-auto-probe-detached detached complete: 21ms
+[2026-12-28T08:38:38.639Z] [DEBUG] [pid 9095] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-28T08:38:38.643Z] [INFO] [pid 9095] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":1,"providers":["kilo","ollama-cloud","cline","zenmux","llm7","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-28T08:38:38.647Z] [DEBUG] [pid 9095] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-28T08:38:39.071Z] [INFO] [pid 9095] [built-in-toggle] [built-in-toggle] opencode-free: endpoint refresh 9/93 free models
+[2026-12-28T08:38:39.071Z] [INFO] [pid 9095] [session-start-metrics] session_start built-in-toggle-refresh-opencode-free detached complete: 450ms
+[2026-12-28T08:38:43.651Z] [DEBUG] [pid 9095] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-28T08:38:43.689Z] [INFO] [pid 9095] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":2,"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-28T08:38:43.689Z] [INFO] [pid 9095] [session-start-metrics] session_start native-model-refresh-retry-1 detached complete: 44ms
+[2026-12-28T08:38:58.700Z] [DEBUG] [pid 9095] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-28T08:38:58.730Z] [INFO] [pid 9095] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":3,"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-28T08:38:58.731Z] [INFO] [pid 9095] [session-start-metrics] session_start native-model-refresh-retry-2 detached complete: 37ms
+[2026-12-28T08:39:28.756Z] [DEBUG] [pid 9095] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-28T08:39:28.785Z] [WARN] [pid 9095] [native-provider] [native-model-refresh] refresh incomplete; catalogs stay as-is until the next refresh {"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-28T08:39:28.785Z] [INFO] [pid 9095] [session-start-metrics] session_start native-model-refresh-retry-3 detached complete: 39ms
+[2026-12-31T09:44:24.133Z] [INFO] [pid 17896] [pi-free] [pi-free] Initializing (global free-only: true)
+[2026-12-31T09:44:24.134Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered kilo with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.143Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered ollama-cloud with global toggle (0 free, 20 total)
+[2026-12-31T09:44:24.143Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered cline with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.143Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered zenmux with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered llm7 with global toggle (2 free, 3 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered deepinfra with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered sambanova with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered novita with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered venice with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered infron with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered merge with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered commandcode with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered fastrouter with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered requesty with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered stepfun with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered gmi with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered agnes with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.144Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered routeway with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.145Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered opengateway with global toggle (1 free, 10 total)
+[2026-12-31T09:44:24.145Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered tokenrouter with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.145Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered anyapi with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.145Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered bai with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.146Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered orcarouter with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.146Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered xkiro with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.146Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered inferx with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.146Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered amd-tokenlab with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.146Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered trustedrouter with global toggle (0 free, 0 total)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] Registered opencode-free with global toggle (9 free, 93 total)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [built-in-toggle] [built-in-toggle] opencode-free: cache-sync 93 models (9 free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] Applying initial free-only filter
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] kilo: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] ollama-cloud: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] cline: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] zenmux: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] llm7: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] deepinfra: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] sambanova: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] novita: invalidated native model filter (free)
+[2026-12-31T09:44:24.148Z] [INFO] [pid 17896] [pi-free] [pi-free] venice: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] infron: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] merge: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] commandcode: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] fastrouter: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] requesty: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] stepfun: invalidated native model filter (all)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] gmi: invalidated native model filter (all)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] agnes: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] routeway: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] opengateway: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] tokenrouter: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] anyapi: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] bai: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] orcarouter: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] xkiro: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] inferx: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] amd-tokenlab: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] trustedrouter: invalidated native model filter (free)
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [pi-free] [pi-free] opencode-free: filtered to 9 free models
+[2026-12-31T09:44:24.149Z] [INFO] [pid 17896] [startup-timing] [pi-free] startup complete in 18ms (from first module load; module graph 2ms) {"runId":"bbdffdb6","totalMs":18,"moduleGraphMs":2,"origin":"first-module-load","providers":27,"cacheHits":0,"networkFetches":0,"networkMsTotal":0,"cacheNetwork":[],"sessionStartHandlers":[],"detachedSessionWork":[],"failures":[],"slowest":[{"provider":"kilo","durationMs":11,"success":true},{"provider":"ollama","durationMs":11,"success":true},{"provider":"cline","durationMs":3,"success":true},{"provider":"zenmux","durationMs":3,"success":true},{"provider":"llm7","durationMs":2,"success":true}]}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: kilo {"durationMs":11,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: ollama {"durationMs":11,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: cline {"durationMs":3,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: zenmux {"durationMs":3,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: llm7 {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: deepinfra {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: sambanova {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: novita {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: venice {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: infron {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: merge {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: commandCode {"durationMs":2,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: fastrouter {"durationMs":1,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: requesty {"durationMs":1,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: stepfun {"durationMs":1,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: gmi {"durationMs":1,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: agnes {"durationMs":1,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: routeway {"durationMs":1,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: opengateway {"durationMs":1,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: tokenRouter {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: anyapi {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: bai {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: orcarouter {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: xkiro {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: inferx {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: amdTokenlab {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.149Z] [DEBUG] [pid 17896] [startup-timing] [pi-free] provider setup: trustedrouter {"durationMs":0,"success":true}
+[2026-12-31T09:44:24.150Z] [INFO] [pid 17896] [pi-free] [pi-free] Loaded with 28 providers
+[2026-12-31T09:44:24.151Z] [INFO] [pid 17896] [config] Config saved {"path":"/home/vincentb/.pi/free.json","keys":["free_only"]}
+[2026-12-31T09:44:24.152Z] [INFO] [pid 17896] [pi-ai-loader] pi-ai fast path unavailable; used fallback {"entry":"compat","code":"ERR_MODULE_NOT_FOUND","fastPathRoot":null,"recovered":"on-disk","resolvedRoot":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai","resolvedFile":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js"}
+[2026-12-31T09:44:24.633Z] [INFO] [pid 17896] [session-start-metrics] session_start opencode-readiness handler return: 0ms
+[2026-12-31T09:44:24.634Z] [INFO] [pid 17896] [session-start-metrics] session_start opencode-readiness-detached detached complete: 0ms
+[2026-12-31T09:44:24.640Z] [INFO] [pid 17896] [session-start-metrics] session_start openrouter-free-view handler complete: 6ms
+[2026-12-31T09:44:24.641Z] [INFO] [pid 17896] [session-start-metrics] session_start native-model-refresh handler complete: 0ms
+[2026-12-31T09:44:24.641Z] [INFO] [pid 17896] [session-start-metrics] session_start ollama-cloud handler complete: 0ms
+[2026-12-31T09:44:24.641Z] [INFO] [pid 17896] [session-start-metrics] session_start deepinfra-auto-probe handler return: 0ms
+[2026-12-31T09:44:24.641Z] [INFO] [pid 17896] [session-start-metrics] session_start sambanova-auto-probe handler return: 0ms
+[2026-12-31T09:44:24.641Z] [INFO] [pid 17896] [session-start-metrics] session_start novita-auto-probe handler return: 0ms
+[2026-12-31T09:44:24.641Z] [INFO] [pid 17896] [session-start-metrics] session_start routeway-auto-probe handler return: 0ms
+[2026-12-31T09:44:24.643Z] [DEBUG] [pid 17896] [built-in-toggle] [built-in-toggle] opencode-free: no saved model to restore {"run":"c5ca6279","contextProvider":"llm7","contextModelId":"default"}
+[2026-12-31T09:44:24.652Z] [INFO] [pid 17896] [session-start-metrics] session_start built-in-toggle handler complete: 11ms
+[2026-12-31T09:44:24.652Z] [INFO] [pid 17896] [session-start-metrics] session_start built-in-toggle-restore-opencode-free detached complete: 9ms
+[2026-12-31T09:44:24.654Z] [INFO] [pid 17896] [session-start-metrics] session_start deepinfra-auto-probe-detached detached complete: 12ms
+[2026-12-31T09:44:24.654Z] [INFO] [pid 17896] [session-start-metrics] session_start sambanova-auto-probe-detached detached complete: 12ms
+[2026-12-31T09:44:24.654Z] [INFO] [pid 17896] [session-start-metrics] session_start novita-auto-probe-detached detached complete: 13ms
+[2026-12-31T09:44:24.665Z] [INFO] [pid 17896] [session-start-metrics] session_start routeway-auto-probe-detached detached complete: 24ms
+[2026-12-31T09:44:24.676Z] [DEBUG] [pid 17896] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:44:24.681Z] [INFO] [pid 17896] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":1,"providers":["kilo","ollama-cloud","cline","zenmux","llm7","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:44:24.683Z] [DEBUG] [pid 17896] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:44:25.076Z] [INFO] [pid 17896] [built-in-toggle] [built-in-toggle] opencode-free: endpoint refresh 10/92 free models
+[2026-12-31T09:44:25.076Z] [INFO] [pid 17896] [session-start-metrics] session_start built-in-toggle-refresh-opencode-free detached complete: 424ms
+[2026-12-31T09:44:29.688Z] [DEBUG] [pid 17896] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:44:29.732Z] [INFO] [pid 17896] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":2,"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:44:29.732Z] [INFO] [pid 17896] [session-start-metrics] session_start native-model-refresh-retry-1 detached complete: 50ms
+[2026-12-31T09:44:44.745Z] [DEBUG] [pid 17896] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:44:44.777Z] [INFO] [pid 17896] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":3,"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:44:44.777Z] [INFO] [pid 17896] [session-start-metrics] session_start native-model-refresh-retry-2 detached complete: 39ms
+[2026-12-31T09:45:13.309Z] [INFO] [pid 18745] [pi-free] [pi-free] Initializing (global free-only: true)
+[2026-12-31T09:45:13.310Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered kilo with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.315Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered ollama-cloud with global toggle (0 free, 20 total)
+[2026-12-31T09:45:13.315Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered cline with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.315Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered zenmux with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered llm7 with global toggle (2 free, 3 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered deepinfra with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered sambanova with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered novita with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered venice with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered infron with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered merge with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered commandcode with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered fastrouter with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered requesty with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered stepfun with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered gmi with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered agnes with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.316Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered routeway with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered opengateway with global toggle (1 free, 10 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered tokenrouter with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered anyapi with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered bai with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered orcarouter with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered xkiro with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered inferx with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered amd-tokenlab with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.318Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered trustedrouter with global toggle (0 free, 0 total)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] Registered opencode-free with global toggle (10 free, 92 total)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [built-in-toggle] [built-in-toggle] opencode-free: cache-sync 92 models (10 free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] Applying initial free-only filter
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] kilo: invalidated native model filter (free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] ollama-cloud: invalidated native model filter (free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] cline: invalidated native model filter (free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] zenmux: invalidated native model filter (free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] llm7: invalidated native model filter (free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] deepinfra: invalidated native model filter (free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] sambanova: invalidated native model filter (free)
+[2026-12-31T09:45:13.320Z] [INFO] [pid 18745] [pi-free] [pi-free] novita: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] venice: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] infron: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] merge: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] commandcode: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] fastrouter: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] requesty: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] stepfun: invalidated native model filter (all)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] gmi: invalidated native model filter (all)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] agnes: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] routeway: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] opengateway: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] tokenrouter: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] anyapi: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] bai: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] orcarouter: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] xkiro: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] inferx: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] amd-tokenlab: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] trustedrouter: invalidated native model filter (free)
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] opencode-free: filtered to 10 free models
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [startup-timing] [pi-free] startup complete in 14ms (from first module load; module graph 1ms) {"runId":"192d953a","totalMs":14,"moduleGraphMs":1,"origin":"first-module-load","providers":27,"cacheHits":0,"networkFetches":0,"networkMsTotal":0,"cacheNetwork":[],"sessionStartHandlers":[],"detachedSessionWork":[],"failures":[],"slowest":[{"provider":"kilo","durationMs":9,"success":true},{"provider":"ollama","durationMs":8,"success":true},{"provider":"cline","durationMs":3,"success":true},{"provider":"zenmux","durationMs":3,"success":true},{"provider":"llm7","durationMs":3,"success":true}]}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: kilo {"durationMs":9,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: ollama {"durationMs":8,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: cline {"durationMs":3,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: zenmux {"durationMs":3,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: llm7 {"durationMs":3,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: deepinfra {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: sambanova {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: novita {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: venice {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: infron {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: merge {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: commandCode {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: fastrouter {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: requesty {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: stepfun {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: gmi {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: agnes {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: routeway {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: opengateway {"durationMs":2,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: tokenRouter {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: anyapi {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: bai {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: orcarouter {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: xkiro {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: inferx {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: amdTokenlab {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [DEBUG] [pid 18745] [startup-timing] [pi-free] provider setup: trustedrouter {"durationMs":0,"success":true}
+[2026-12-31T09:45:13.321Z] [INFO] [pid 18745] [pi-free] [pi-free] Loaded with 28 providers
+[2026-12-31T09:45:13.325Z] [INFO] [pid 18745] [config] Config saved {"path":"/home/vincentb/.pi/free.json","keys":["free_only"]}
+[2026-12-31T09:45:13.326Z] [INFO] [pid 18745] [pi-ai-loader] pi-ai fast path unavailable; used fallback {"entry":"compat","code":"ERR_MODULE_NOT_FOUND","fastPathRoot":null,"recovered":"on-disk","resolvedRoot":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai","resolvedFile":"/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js"}
+[2026-12-31T09:45:13.647Z] [INFO] [pid 18745] [session-start-metrics] session_start opencode-readiness handler return: 0ms
+[2026-12-31T09:45:13.647Z] [INFO] [pid 18745] [session-start-metrics] session_start opencode-readiness-detached detached complete: 0ms
+[2026-12-31T09:45:13.659Z] [INFO] [pid 18745] [session-start-metrics] session_start openrouter-free-view handler complete: 12ms
+[2026-12-31T09:45:13.662Z] [INFO] [pid 18745] [session-start-metrics] session_start native-model-refresh handler complete: 0ms
+[2026-12-31T09:45:13.662Z] [INFO] [pid 18745] [session-start-metrics] session_start ollama-cloud handler complete: 0ms
+[2026-12-31T09:45:13.662Z] [INFO] [pid 18745] [session-start-metrics] session_start deepinfra-auto-probe handler return: 0ms
+[2026-12-31T09:45:13.662Z] [INFO] [pid 18745] [session-start-metrics] session_start sambanova-auto-probe handler return: 0ms
+[2026-12-31T09:45:13.662Z] [INFO] [pid 18745] [session-start-metrics] session_start novita-auto-probe handler return: 0ms
+[2026-12-31T09:45:13.662Z] [INFO] [pid 18745] [session-start-metrics] session_start routeway-auto-probe handler return: 0ms
+[2026-12-31T09:45:13.665Z] [DEBUG] [pid 18745] [built-in-toggle] [built-in-toggle] opencode-free: no saved model to restore {"run":"25709eac","contextProvider":"llm7","contextModelId":"default"}
+[2026-12-31T09:45:13.671Z] [INFO] [pid 18745] [session-start-metrics] session_start built-in-toggle handler complete: 9ms
+[2026-12-31T09:45:13.671Z] [INFO] [pid 18745] [session-start-metrics] session_start built-in-toggle-restore-opencode-free detached complete: 7ms
+[2026-12-31T09:45:13.673Z] [INFO] [pid 18745] [session-start-metrics] session_start deepinfra-auto-probe-detached detached complete: 11ms
+[2026-12-31T09:45:13.673Z] [INFO] [pid 18745] [session-start-metrics] session_start sambanova-auto-probe-detached detached complete: 11ms
+[2026-12-31T09:45:13.673Z] [INFO] [pid 18745] [session-start-metrics] session_start novita-auto-probe-detached detached complete: 11ms
+[2026-12-31T09:45:13.679Z] [INFO] [pid 18745] [session-start-metrics] session_start routeway-auto-probe-detached detached complete: 17ms
+[2026-12-31T09:45:13.684Z] [DEBUG] [pid 18745] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:45:13.688Z] [INFO] [pid 18745] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":1,"providers":["kilo","ollama-cloud","cline","zenmux","llm7","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:45:13.690Z] [DEBUG] [pid 18745] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:45:14.121Z] [INFO] [pid 18745] [built-in-toggle] [built-in-toggle] opencode-free: endpoint refresh 10/92 free models
+[2026-12-31T09:45:14.121Z] [INFO] [pid 18745] [session-start-metrics] session_start built-in-toggle-refresh-opencode-free detached complete: 450ms
+[2026-12-31T09:45:14.801Z] [DEBUG] [pid 17896] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:45:14.832Z] [WARN] [pid 17896] [native-provider] [native-model-refresh] refresh incomplete; catalogs stay as-is until the next refresh {"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:45:14.833Z] [INFO] [pid 17896] [session-start-metrics] session_start native-model-refresh-retry-3 detached complete: 40ms
+[2026-12-31T09:45:18.698Z] [DEBUG] [pid 18745] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:45:18.732Z] [INFO] [pid 18745] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":2,"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:45:18.732Z] [INFO] [pid 18745] [session-start-metrics] session_start native-model-refresh-retry-1 detached complete: 42ms
+[2026-12-31T09:45:33.744Z] [DEBUG] [pid 18745] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:45:33.779Z] [INFO] [pid 18745] [native-provider] [native-model-refresh] refresh published nothing; retrying with backoff {"attempt":3,"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:45:33.779Z] [INFO] [pid 18745] [session-start-metrics] session_start native-model-refresh-retry-2 detached complete: 43ms
+[2026-12-31T09:46:03.802Z] [DEBUG] [pid 18745] [native-provider] [llm7] persisting 2/3 models (free view)
+[2026-12-31T09:46:03.836Z] [WARN] [pid 18745] [native-provider] [native-model-refresh] refresh incomplete; catalogs stay as-is until the next refresh {"providers":["kilo","ollama-cloud","cline","zenmux","deepinfra","sambanova","novita","venice","infron","merge","commandcode","fastrouter","requesty","stepfun","gmi","agnes","routeway","opengateway","tokenrouter","anyapi","bai","orcarouter","xkiro","inferx","amd-tokenlab","trustedrouter"]}
+[2026-12-31T09:46:03.836Z] [INFO] [pid 18745] [session-start-metrics] session_start native-model-refresh-retry-3 detached complete: 47ms

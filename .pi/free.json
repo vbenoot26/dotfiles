@@ -55,6 +55,8 @@
   "inferx_show_paid": false,
   "amd_tokenlab_api_key": "",
   "amd_tokenlab_show_paid": false,
+  "trustedrouter_api_key": "",
+  "trustedrouter_show_paid": false,
   "opencode_show_paid": false,
   "opencode_free_show_paid": false,
   "auto_fallback": false,

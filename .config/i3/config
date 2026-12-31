@@ -203,8 +203,8 @@ default_border pixel 1
 default_floating_border pixel 1
 hide_edge_borders smart
 
-exec_always feh --bg-scale ~/background/outerwilds.jpg
-exec_always wallust run ~/background/outerwilds.jpg
+exec_always feh --bg-scale ~/background/stardewvalley.png
+exec_always wallust run ~/background/stardewvalley.png
 
 #Floating windows
 for_window [window_role="About"] floating enable
@@ -228,6 +228,8 @@ exec_always --no-startup-id pkaction
 exec --no-startup-id i3-msg "workspace $ws1; exec wezterm"
 exec --no-startup-id i3-msg "workspace $ws2; exec ladybird"
 exec --no-startup-id i3-msg "workspace $ws3; exec spotify-launcher"
+
+bindsym $mod+Shift+x exec --no-startup-id flameshot full -c
 
 exec_always --no-startup-id xss-lock --transfer-sleep-lock -- ascii3lock
 

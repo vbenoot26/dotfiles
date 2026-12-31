@@ -30,7 +30,7 @@ config.status_update_interval = 150
 require 'hooks'
 
 require('keys').apply(config)
-config.window_background_image = '/home/vbenoot/background/outerwilds.jpg'
+config.window_background_image = '/home/vbenoot/background/stardewvalley.png'
 config.window_background_image_hsb = {
 	brightness = 0.05, -- 95% darker
 	hue = 1.0,

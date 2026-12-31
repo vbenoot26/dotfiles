@@ -31,10 +31,10 @@
       ]
     }
   },
-  "lastUpdated": 1797273734402,
+  "lastUpdated": 1798710313646,
   "diagnostics": {
     "piAi": {
-      "recordedAt": 1797273734402,
+      "recordedAt": 1798710313645,
       "fastPathRoot": null,
       "fastPathVersion": null,
       "fastPathDefines": {
@@ -45,29 +45,29 @@
       "vendored": true,
       "entries": {
         "compat": {
-          "root": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
-          "version": "1.10.0",
-          "file": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js",
+          "root": "/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
+          "version": "1.3.0",
+          "file": "/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js",
           "source": "on-disk",
           "via": "host-entry/direct"
         },
         "providers/all": {
-          "root": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
-          "version": "1.10.0",
-          "file": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/providers/all.js",
+          "root": "/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
+          "version": "1.3.0",
+          "file": "/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/providers/all.js",
           "source": "on-disk",
           "via": "host-entry/direct"
         }
       },
       "events": [
         {
-          "at": "2026-12-14T18:42:13.650Z",
+          "at": "2026-12-31T09:45:13.326Z",
           "entry": "compat",
           "code": "ERR_MODULE_NOT_FOUND",
           "fastPathRoot": null,
           "recovered": "on-disk",
-          "resolvedRoot": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
-          "resolvedFile": "/usr/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js"
+          "resolvedRoot": "/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai",
+          "resolvedFile": "/home/vincentb/.local/lib/node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js"
         }
       ]
     }

@@ -107,4 +107,3 @@ export EDITOR="helix"
 
 # Create the alias.
 alias dmen='dmenu_run -nb "$color0" -nf "$color15" -sb "$color1" -sf "$color15"'
-source /home/vbenoot/.safe-chain/scripts/init-posix.sh # Safe-chain Zsh initialization script
