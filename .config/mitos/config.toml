@@ -47,6 +47,9 @@ f = [":pipe-to golangci-lint run --enable-only wsl_v5 --fix", ":reload-all", ":l
 
 w = [":toggle-option soft-wrap.enable"]
 
+[editor]
+line-number = "relative"
+
 [keys.insert]
 "C-[" = "normal_mode"
 

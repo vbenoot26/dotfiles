@@ -1,7 +1,7 @@
 local M = {}
 
 M.create = function(cwd, label)
-  local wezterm = require 'wezterm'
+	local wezterm = require 'wezterm'
 	local _, helix_pane, window = wezterm.mux.spawn_window({
 		workspace = label,
 		cwd = cwd,
@@ -19,10 +19,10 @@ M.create = function(cwd, label)
 		cwd = cwd,
 	})
 
-	helix_pane:send_text("helix .\n")
+	helix_pane:send_text("ms .\n")
 	lazygit_pane:send_text("lazygit\n")
 
-	local _, clanker_pane = window:spawn_tab {cwd = cwd}
+	local _, clanker_pane = window:spawn_tab { cwd = cwd }
 
 	clanker_pane:send_text("pi\n")
 
@@ -30,4 +30,3 @@ M.create = function(cwd, label)
 end
 
 return M
-
